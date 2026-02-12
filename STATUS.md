@@ -33,12 +33,12 @@
 
 ### Chapters
 - [x] **Chapter 1: Port Olímpic** — drafted with audio tags, audio generated (18 min)
+- [x] **Chapter 2: The Forty-Second PR Review** — drafted with audio tags, audio generated (18 min)
 
 ---
 
 ## Next Steps
 
-- [ ] Chapter 2: "The Forty-Second PR Review" — Joris's workday, AI-augmented coding
 - [ ] Chapter 3: "Coworking" — deeper into the space and characters
 - [ ] Chapter 4: "The Ones Who Leave Early" — first departures noticed
 - [ ] Chapter 5: "An Email From David" — the inciting incident call
@@ -93,23 +93,24 @@ offshore/
 │   └── multi-voice-tts.js
 └── drafts/
     └── part-1/
-        └── 01-port-olimpic.md  ✅ DONE
+        ├── 01-port-olimpic.md  ✅ DONE
+        └── 02-the-forty-second-pr-review.md  ✅ DONE
 ```
 
 ---
 
-## To Generate Chapter 2
+## To Generate Chapter 3
 
 1. Read BIBLE.md for world state and characters
-2. Read CHAPTERS.md for chapter beat: "The Forty-Second PR Review"
+2. Read CHAPTERS.md for chapter beat: "Coworking"
 3. Use the chapter generation prompt from PROMPTS.md
 4. Include audio tags: `[NARRATOR]`, `[JORIS]`, `[CHARACTER:emotion]`
-5. Key elements for Ch2:
-   - Joris at work in the coworking
-   - The speed of AI-assisted coding (40 seconds for what took weeks)
-   - Internal conflict about what his job has become
-   - Possible brief interaction with Tomás or Yuki
-   - End with something that pulls toward Chapter 3
+5. Key elements for Ch3:
+   - Deeper dive into The Dock coworking space
+   - More character interactions (Anna, Yuki, Tomás, others)
+   - The community that exists there, tensions and camaraderie
+   - The slow emptying that's beginning
+   - End with something that pulls toward Chapter 4
 
 ---
 
