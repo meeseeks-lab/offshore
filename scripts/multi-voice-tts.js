@@ -1,0 +1,310 @@
+#!/usr/bin/env node
+/**
+ * Multi-Voice TTS Generator for OFFSHORE
+ * 
+ * Generates audiobook-style narration with different voices for different characters.
+ * 
+ * Usage:
+ *   node multi-voice-tts.js <input.md> <output.mp3> [--dry-run]
+ * 
+ * Input format:
+ *   Use [SPEAKER] tags before each segment:
+ *   
+ *   [NARRATOR] The morning light filtered through the porthole.
+ *   [JORIS] "I should get up," I muttered.
+ *   [ELENA] "Five more minutes."
+ *   [NARRATOR] She pulled the blanket tighter.
+ * 
+ *   Untagged text defaults to NARRATOR.
+ */
+
+const fs = require('fs');
+const path = require('path');
+const { execSync, spawn } = require('child_process');
+
+// Voice assignments - OpenAI TTS voices
+const VOICES = {
+  // Main narration
+  NARRATOR: 'onyx',      // Deep, authoritative - main narrative voice
+  JORIS: 'onyx',         // Same as narrator for first-person internal
+  
+  // Primary characters
+  ELENA: 'nova',         // Warm female
+  DAVID: 'alloy',        // Neutral, everyman
+  MARC: 'echo',          // Warm male with edge
+  
+  // Coworking
+  ANNA: 'shimmer',       // Soft female
+  YUKI: 'nova',          // Using nova, could differentiate with rate
+  TOMAS: 'fable',        // Expressive, older
+  
+  // Marina
+  PACO: 'fable',         // Expressive, character voice
+  INGRID: 'shimmer',     // Soft female
+  LARS: 'echo',          // Male
+  KARIM: 'echo',         // Male
+  
+  // Default fallback
+  DEFAULT: 'onyx'
+};
+
+// OpenAI TTS models
+const TTS_MODEL = 'tts-1-hd';  // Higher quality, slower
+// const TTS_MODEL = 'tts-1';  // Faster, slightly lower quality
+
+// Parse command line
+const args = process.argv.slice(2);
+const dryRun = args.includes('--dry-run');
+const inputFile = args.find(a => !a.startsWith('--') && a.endsWith('.md'));
+const outputFile = args.find(a => !a.startsWith('--') && a.endsWith('.mp3'));
+
+if (!inputFile) {
+  console.log(`
+Multi-Voice TTS Generator for OFFSHORE
+
+Usage:
+  node multi-voice-tts.js <input.md> <output.mp3> [--dry-run]
+
+Options:
+  --dry-run    Parse and show segments without generating audio
+
+Voice Assignments:
+${Object.entries(VOICES).map(([k, v]) => `  ${k.padEnd(12)} → ${v}`).join('\n')}
+
+Input Format:
+  [NARRATOR] Prose text here.
+  [ELENA] "Dialogue from Elena."
+  [MARC] "Something Marc says."
+  
+  Untagged paragraphs default to NARRATOR.
+`);
+  process.exit(0);
+}
+
+/**
+ * Parse manuscript into segments with speaker tags
+ */
+function parseManuscript(text) {
+  const segments = [];
+  const lines = text.split('\n');
+  
+  let currentSpeaker = 'NARRATOR';
+  let currentText = [];
+  
+  const speakerPattern = /^\[([A-Z_]+)\]\s*/;
+  
+  for (const line of lines) {
+    const match = line.match(speakerPattern);
+    
+    if (match) {
+      // Save previous segment if exists
+      if (currentText.length > 0) {
+        const text = currentText.join(' ').trim();
+        if (text) {
+          segments.push({ speaker: currentSpeaker, text });
+        }
+      }
+      
+      // Start new segment
+      currentSpeaker = match[1];
+      const remainder = line.replace(speakerPattern, '').trim();
+      currentText = remainder ? [remainder] : [];
+    } else if (line.trim()) {
+      // Continue current segment
+      currentText.push(line.trim());
+    } else if (currentText.length > 0) {
+      // Empty line - save segment and reset to narrator
+      const text = currentText.join(' ').trim();
+      if (text) {
+        segments.push({ speaker: currentSpeaker, text });
+      }
+      currentText = [];
+      currentSpeaker = 'NARRATOR';
+    }
+  }
+  
+  // Don't forget last segment
+  if (currentText.length > 0) {
+    const text = currentText.join(' ').trim();
+    if (text) {
+      segments.push({ speaker: currentSpeaker, text });
+    }
+  }
+  
+  return segments;
+}
+
+/**
+ * Get voice for speaker
+ */
+function getVoice(speaker) {
+  return VOICES[speaker] || VOICES.DEFAULT;
+}
+
+/**
+ * Generate audio for a single segment using OpenAI TTS
+ */
+async function generateSegmentAudio(segment, index, outputDir) {
+  const voice = getVoice(segment.speaker);
+  const outputPath = path.join(outputDir, `segment_${String(index).padStart(4, '0')}.mp3`);
+  
+  // Get API key
+  const apiKey = execSync('pass show openai/api-key', { encoding: 'utf-8' }).trim();
+  
+  const payload = JSON.stringify({
+    model: TTS_MODEL,
+    input: segment.text,
+    voice: voice
+  });
+  
+  return new Promise((resolve, reject) => {
+    const curl = spawn('curl', [
+      '-s',
+      'https://api.openai.com/v1/audio/speech',
+      '-H', `Authorization: Bearer ${apiKey}`,
+      '-H', 'Content-Type: application/json',
+      '-d', payload,
+      '-o', outputPath
+    ]);
+    
+    curl.on('close', (code) => {
+      if (code === 0) {
+        resolve(outputPath);
+      } else {
+        reject(new Error(`curl exited with code ${code}`));
+      }
+    });
+    
+    curl.on('error', reject);
+  });
+}
+
+/**
+ * Concatenate audio segments using ffmpeg
+ */
+function concatenateAudio(segmentPaths, outputPath) {
+  const listFile = '/tmp/offshore-concat-list.txt';
+  const listContent = segmentPaths.map(p => `file '${p}'`).join('\n');
+  fs.writeFileSync(listFile, listContent);
+  
+  execSync(`ffmpeg -y -f concat -safe 0 -i ${listFile} -c copy "${outputPath}"`, {
+    stdio: 'inherit'
+  });
+  
+  fs.unlinkSync(listFile);
+}
+
+/**
+ * Main
+ */
+async function main() {
+  console.log('📖 Multi-Voice TTS Generator for OFFSHORE\n');
+  
+  // Read input
+  const inputPath = path.resolve(inputFile);
+  if (!fs.existsSync(inputPath)) {
+    console.error(`Error: Input file not found: ${inputPath}`);
+    process.exit(1);
+  }
+  
+  const text = fs.readFileSync(inputPath, 'utf-8');
+  console.log(`📄 Input: ${inputPath}`);
+  
+  // Parse segments
+  const segments = parseManuscript(text);
+  console.log(`🔍 Found ${segments.length} segments\n`);
+  
+  // Show segment breakdown
+  const speakerCounts = {};
+  for (const seg of segments) {
+    speakerCounts[seg.speaker] = (speakerCounts[seg.speaker] || 0) + 1;
+  }
+  
+  console.log('Speakers:');
+  for (const [speaker, count] of Object.entries(speakerCounts).sort((a, b) => b[1] - a[1])) {
+    const voice = getVoice(speaker);
+    console.log(`  ${speaker.padEnd(12)} × ${count} segments → ${voice}`);
+  }
+  console.log();
+  
+  // Show first few segments as preview
+  console.log('Preview (first 5 segments):');
+  for (let i = 0; i < Math.min(5, segments.length); i++) {
+    const seg = segments[i];
+    const preview = seg.text.length > 60 ? seg.text.slice(0, 60) + '...' : seg.text;
+    console.log(`  [${seg.speaker}] "${preview}"`);
+  }
+  console.log();
+  
+  if (dryRun) {
+    console.log('🏃 Dry run - no audio generated');
+    
+    // Estimate duration (~150 words per minute, ~5 chars per word)
+    const totalChars = segments.reduce((sum, s) => sum + s.text.length, 0);
+    const estWords = totalChars / 5;
+    const estMinutes = estWords / 150;
+    console.log(`\n📊 Estimates:`);
+    console.log(`   Characters: ${totalChars.toLocaleString()}`);
+    console.log(`   Words: ~${Math.round(estWords).toLocaleString()}`);
+    console.log(`   Duration: ~${estMinutes.toFixed(1)} minutes`);
+    
+    // Estimate cost (OpenAI TTS: $15 per 1M chars for tts-1-hd)
+    const costPer1M = TTS_MODEL === 'tts-1-hd' ? 30 : 15;
+    const estCost = (totalChars / 1_000_000) * costPer1M;
+    console.log(`   Est. cost: ~$${estCost.toFixed(3)}`);
+    
+    return;
+  }
+  
+  if (!outputFile) {
+    console.error('Error: Output file required (use --dry-run to preview)');
+    process.exit(1);
+  }
+  
+  // Create temp directory for segments
+  const tempDir = `/tmp/offshore-tts-${Date.now()}`;
+  fs.mkdirSync(tempDir, { recursive: true });
+  console.log(`📁 Temp directory: ${tempDir}`);
+  
+  // Generate audio for each segment
+  console.log('\n🎙️  Generating audio...\n');
+  const segmentPaths = [];
+  
+  for (let i = 0; i < segments.length; i++) {
+    const seg = segments[i];
+    const voice = getVoice(seg.speaker);
+    const preview = seg.text.length > 40 ? seg.text.slice(0, 40) + '...' : seg.text;
+    
+    process.stdout.write(`  [${i + 1}/${segments.length}] ${seg.speaker} (${voice}): "${preview}"`);
+    
+    try {
+      const outputPath = await generateSegmentAudio(seg, i, tempDir);
+      segmentPaths.push(outputPath);
+      console.log(' ✓');
+    } catch (err) {
+      console.log(' ✗');
+      console.error(`    Error: ${err.message}`);
+    }
+  }
+  
+  // Concatenate
+  console.log('\n🔗 Concatenating segments...');
+  const outputPath = path.resolve(outputFile);
+  concatenateAudio(segmentPaths, outputPath);
+  
+  // Cleanup
+  console.log('🧹 Cleaning up temp files...');
+  for (const p of segmentPaths) {
+    fs.unlinkSync(p);
+  }
+  fs.rmdirSync(tempDir);
+  
+  // Done
+  const stats = fs.statSync(outputPath);
+  console.log(`\n✅ Done! Output: ${outputPath} (${(stats.size / 1024 / 1024).toFixed(1)} MB)`);
+}
+
+main().catch(err => {
+  console.error('Fatal error:', err);
+  process.exit(1);
+});
