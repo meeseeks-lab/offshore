@@ -44,6 +44,9 @@ const VOICES = {
   LARS: 'echo',          // Male
   KARIM: 'echo',         // Male
   
+  // Minor characters
+  LOTTERY_GUY: 'fable', // Brief, local character
+  
   // Default fallback
   DEFAULT: 'onyx'
 };

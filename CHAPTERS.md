@@ -1,7 +1,7 @@
 # OFFSHORE — Chapter Outline
 
 ## PART I — SIGNAL
-*(2027)*
+*(2026)*
 
 1. **Port Olímpic** — Morning on the boat. The life he's built.
 2. **The Forty-Second PR Review** — His job now: mass-producing what used to take weeks.
@@ -12,7 +12,7 @@
 7. **Summer in the Marina** — The calm before. Barcelona in August.
 
 ## PART II — NOISE
-*(2028)*
+*(2027)*
 
 8. **The One-Person Unicorn** — AI-native startups eating the world.
 9. **Empty Desks** — The coworking thins. The vibe shifts.
@@ -24,7 +24,7 @@
 15. **Thinning** — The social fabric frays. Who's left?
 
 ## PART III — CASCADE
-*(2029)*
+*(2028)*
 
 16. **Restructured** — Elena's job disappears.
 17. **The Walk to Nowhere** — The commute when there's nothing to commute to.
@@ -36,7 +36,7 @@
 23. **Loading the Boat** — Preparing for departure. Or not.
 
 ## PART IV — OFFSHORE
-*(2030)*
+*(2029)*
 
 24. **Departure** — He leaves. Or chooses to stay.
 25. **The Coast** — If sailing: the journey south.

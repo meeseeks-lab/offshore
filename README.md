@@ -9,7 +9,7 @@ Speculative fiction / near-future sci-fi
 Gibson · Stephenson · Sterling · Stross · Vinge · Doctorow · Suarez · Watts · Liu Cixin · Clavell
 
 ## Timeline
-2027–2030
+2026–2029
 
 ## Status
 Outlining

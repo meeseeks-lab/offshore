@@ -7,24 +7,24 @@
 ## 📍 World State
 
 ### Timeline
-- **Story span:** 2027–2030 (4 years)
+- **Story span:** 2026–2028 (4 years)
 - **Real-world anchor:** Near-future extrapolation from 2026
 
 ### The AI Transformation
-By 2027, AI has crossed a threshold. Code generation is effectively solved. What follows is the fastest white-collar job displacement in history.
+By 2026, AI has crossed a threshold. Code generation is effectively solved. What follows is the fastest white-collar job displacement in history.
 
 | Year | AI Capability | Economic Reality |
 |------|--------------|------------------|
-| 2027 | Code mostly generated, humans review | "AI is a useful tool" — denial phase |
-| 2028 | Agents ship products autonomously | 1-person "unicorns" emerge, layoffs accelerate |
-| 2029 | Senior devs redundant, entire codebases AI-maintained | The cascade hits all white-collar work |
-| 2030 | New equilibrium forming | Mass unemployment, UBI debates, societal restructuring |
+| 2026 | Code mostly generated, humans review | "AI is a useful tool" — denial phase |
+| 2027 | Agents ship products autonomously | 1-person "unicorns" emerge, layoffs accelerate |
+| 2028 | Senior devs redundant, entire codebases AI-maintained | The cascade hits all white-collar work |
+| 2029 | New equilibrium forming | Mass unemployment, UBI debates, societal restructuring |
 
 ### The Knowledge Gap
 Coders see it first — not because they're first affected, but because they're using the tools doing the affecting. By the time coders are obsolete, lawyers, accountants, writers, marketers, and managers are already gone.
 
 ### Government Response
-Too slow. EU attempts regulation in 2029-2030, but:
+Too slow. EU attempts regulation in 2028-2029, but:
 - Companies that matter are DAOs with no jurisdiction
 - "Employees" are agents
 - Compute is distributed across twelve countries
@@ -66,7 +66,7 @@ Too slow. EU attempts regulation in 2029-2030, but:
 - **Lives:** Apartment in Barcelona (Gràcia? Eixample?)
 - **Profession:** Architecture / Legal / TBD — something that gets automated
 - **How they met:** A vermutería, 2025 or 2026
-- **Relationship status 2027:** Together but not living together
+- **Relationship status 2026:** Together but not living together
 
 **Physical Description:** TBD
 
@@ -83,7 +83,7 @@ Too slow. EU attempts regulation in 2029-2030, but:
 - **Lives:** Suburbs of [Belgian city? Or moved elsewhere?]
 - **Profession:** Corporate developer, traditional employment
 - **Family:** Married, two kids
-- **Situation 2027:** Laid off. Team replaced by 3 people + AI stack.
+- **Situation 2026:** Laid off. Team replaced by 3 people + AI stack.
 
 **Arc:** Scramble → Denial → Reinvention (or failure)
 
@@ -121,7 +121,7 @@ Too slow. EU attempts regulation in 2029-2030, but:
 - **Full name:** Yuki [SURNAME TBD]
 - **Age:** Early 20s
 - **From:** Japan
-- **Arrived:** 2027, peak digital nomad era
+- **Arrived:** 2026, peak digital nomad era
 - **Work:** Content / crypto / something new-economy
 - **Arc:** Disappears mid-story. Went home? Moved on? Couldn't make it work?
 
@@ -198,8 +198,8 @@ Too slow. EU attempts regulation in 2029-2030, but:
 ### The Coworking Space
 - **Location:** Poblenou / @22 district
 - **Name:** TBD (fictional)
-- **Character 2027:** Full, buzzing, startup energy
-- **Character 2029:** Half-empty, anxious, survivors only
+- **Character 2026:** Full, buzzing, startup energy
+- **Character 2028:** Half-empty, anxious, survivors only
 - **Key spots:** Protagonist's desk by window, kitchen, terrace, meeting rooms
 
 ### The Walk
@@ -299,15 +299,15 @@ Too slow. EU attempts regulation in 2029-2030, but:
 
 ## 💻 Tech Details
 
-### Protagonist's Work (2027)
+### Protagonist's Work (2026)
 - **Role:** AI-augmented developer
 - **Reality:** Reviews AI-generated code, mass-produces what used to take weeks
 - **Income:** Good. Contracts through pseudonymous channels.
 - **Tools:** TBD (specific IDE, AI assistants, etc.)
 
-### The AI Stack (2027-2030)
-- **Code generation:** Near-complete by 2027
-- **Agents:** Can ship products autonomously by 2028
+### The AI Stack (2026-2028)
+- **Code generation:** Near-complete by 2026
+- **Agents:** Can ship products autonomously by 2027
 - **Economics:** 1-person companies viable, traditional teams redundant
 
 ### Crypto/Finance
@@ -358,5 +358,5 @@ Too slow. EU attempts regulation in 2029-2030, but:
 
 ---
 
-*Last updated: 2027-02-12*
+*Last updated: 2026-02-12*
 *Version: 0.1*

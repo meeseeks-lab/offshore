@@ -30,16 +30,16 @@ The protagonist isn't surprised by the AI revolution. He's complicit in it. He b
 
 ---
 
-## Timeline: 2027–2030
+## Timeline: 2026–2028
 
 ### The Knowledge Gap
 
 | Year | What coders see | What everyone else sees |
 |------|-----------------|------------------------|
-| **2027** | Code is mostly generated, humans are reviewers | "AI is a useful tool" |
-| **2028** | Agents ship products autonomously, 1-person "teams" get funded | "Some jobs are changing" |
-| **2029** | Senior devs let go. Entire codebases maintained by AI. | "Tech layoffs, probably cyclical" |
-| **2030** | New equilibrium—but what does "work" mean now? | Still catching up |
+| **2026** | Code is mostly generated, humans are reviewers | "AI is a useful tool" |
+| **2027** | Agents ship products autonomously, 1-person "teams" get funded | "Some jobs are changing" |
+| **2028** | Senior devs let go. Entire codebases maintained by AI. | "Tech layoffs, probably cyclical" |
+| **2029** | New equilibrium—but what does "work" mean now? | Still catching up |
 
 The cascade: if human coders are obsolete, other white-collar jobs are *definitely* obsolete. Legal, finance, design, writing, management—all hit before or alongside coding.
 
