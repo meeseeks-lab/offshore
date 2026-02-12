@@ -81,6 +81,26 @@ Input Format:
   process.exit(0);
 }
 
+// Emotion-to-text hints for TTS (prepended to help voice interpretation)
+const EMOTION_HINTS = {
+  hesitant: '(speaking hesitantly) ',
+  warm: '(warmly) ',
+  flat: '(flatly) ',
+  bitter: '(bitterly) ',
+  excited: '(excitedly) ',
+  somber: '(somberly) ',
+  tense: '(tensely) ',
+  casual: '(casually) ',
+  forced: '(with forced cheerfulness) ',
+  quiet: '(quietly) ',
+  sharp: '(sharply) ',
+  gentle: '(gently) ',
+  tired: '(tiredly) ',
+  amused: '(with amusement) ',
+  dry: '(dryly) ',
+  worried: '(with worry) '
+};
+
 /**
  * Parse manuscript into segments with speaker tags
  */
@@ -89,9 +109,11 @@ function parseManuscript(text) {
   const lines = text.split('\n');
   
   let currentSpeaker = 'NARRATOR';
+  let currentEmotion = null;
   let currentText = [];
   
-  const speakerPattern = /^\[([A-Z_]+)\]\s*/;
+  // Matches [SPEAKER] or [SPEAKER:emotion]
+  const speakerPattern = /^\[([A-Z_]+)(?::([a-z]+))?\]\s*/;
   
   for (const line of lines) {
     const match = line.match(speakerPattern);
@@ -99,14 +121,19 @@ function parseManuscript(text) {
     if (match) {
       // Save previous segment if exists
       if (currentText.length > 0) {
-        const text = currentText.join(' ').trim();
+        let text = currentText.join(' ').trim();
         if (text) {
-          segments.push({ speaker: currentSpeaker, text });
+          // Apply emotion hint if present
+          if (currentEmotion && EMOTION_HINTS[currentEmotion]) {
+            text = EMOTION_HINTS[currentEmotion] + text;
+          }
+          segments.push({ speaker: currentSpeaker, emotion: currentEmotion, text });
         }
       }
       
       // Start new segment
       currentSpeaker = match[1];
+      currentEmotion = match[2] || null;  // Capture emotion if present
       const remainder = line.replace(speakerPattern, '').trim();
       currentText = remainder ? [remainder] : [];
     } else if (line.trim()) {
@@ -114,20 +141,27 @@ function parseManuscript(text) {
       currentText.push(line.trim());
     } else if (currentText.length > 0) {
       // Empty line - save segment and reset to narrator
-      const text = currentText.join(' ').trim();
+      let text = currentText.join(' ').trim();
       if (text) {
-        segments.push({ speaker: currentSpeaker, text });
+        if (currentEmotion && EMOTION_HINTS[currentEmotion]) {
+          text = EMOTION_HINTS[currentEmotion] + text;
+        }
+        segments.push({ speaker: currentSpeaker, emotion: currentEmotion, text });
       }
       currentText = [];
       currentSpeaker = 'NARRATOR';
+      currentEmotion = null;
     }
   }
   
   // Don't forget last segment
   if (currentText.length > 0) {
-    const text = currentText.join(' ').trim();
+    let text = currentText.join(' ').trim();
     if (text) {
-      segments.push({ speaker: currentSpeaker, text });
+      if (currentEmotion && EMOTION_HINTS[currentEmotion]) {
+        text = EMOTION_HINTS[currentEmotion] + text;
+      }
+      segments.push({ speaker: currentSpeaker, emotion: currentEmotion, text });
     }
   }
   
@@ -232,7 +266,8 @@ async function main() {
   for (let i = 0; i < Math.min(5, segments.length); i++) {
     const seg = segments[i];
     const preview = seg.text.length > 60 ? seg.text.slice(0, 60) + '...' : seg.text;
-    console.log(`  [${seg.speaker}] "${preview}"`);
+    const emotionTag = seg.emotion ? `:${seg.emotion}` : '';
+    console.log(`  [${seg.speaker}${emotionTag}] "${preview}"`);
   }
   console.log();
   

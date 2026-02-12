@@ -85,9 +85,48 @@ Core themes:
 - Show economic anxiety through specific details, not exposition
 - Avoid: exposition dumps, generic descriptions, stating emotions directly
 
+## AUDIO-READY FORMAT
+
+Write the chapter with TTS markup for multi-voice audiobook generation:
+
+**Speaker tags:**
+- `[NARRATOR]` — prose, description, Joris's internal monologue
+- `[CHARACTER]` — dialogue from that character
+- `[CHARACTER:emotion]` — dialogue with tone hint
+
+**Emotion tags** (optional, for expressive TTS):
+- `:hesitant` — uncertain, trailing off
+- `:warm` — friendly, affectionate  
+- `:flat` — deadpan, suppressed emotion
+- `:bitter` — resentful, sharp
+- `:excited` — energetic, fast
+- `:somber` — sad, heavy
+- `:tense` — stressed, clipped
+- `:casual` — relaxed, throwaway
+
+**Example:**
+```
+[NARRATOR] Anna looked up as I passed. Something in her face made me slow.
+
+[ANNA:hesitant] "Hey... you see the news this morning?"
+
+[NARRATOR] Her voice was careful—the kind of careful that meant bad news.
+
+[JORIS:flat] "Haven't looked yet. What happened?"
+
+[ANNA:somber] "Fifteen hundred people. Dublin. Gone."
+```
+
+**Writing for audio:**
+- Use ellipses (...) for hesitation and trailing off
+- Use em dashes (—) for interruptions or sharp pivots
+- Short sentences hit harder: "Shit." vs "That's really terrible."
+- Describe HOW someone speaks in narration — adds texture between voices
+- Vary sentence rhythm — monotonous prose = monotonous audio
+
 ## OUTPUT
 
-Write the full chapter. Open strong with a hook. End with forward momentum.
+Write the full chapter with speaker tags throughout. Open strong with a hook. End with forward momentum.
 
 ---
 ```
