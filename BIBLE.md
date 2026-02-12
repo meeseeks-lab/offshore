@@ -35,9 +35,9 @@ Too slow. EU attempts regulation in 2029-2030, but:
 ## 👤 Characters
 
 ### Protagonist
-**[NAME TBD]**
-- **Age:** Mid-30s (b. ~1992-1995)
-- **Nationality:** TBD
+**Joris Verbeke**
+- **Age:** Mid-30s (b. 1992)
+- **Nationality:** Belgian (Flemish)
 - **Profession:** Software developer, remote contracts
 - **Home:** 40-foot sailboat, Port Olímpic marina, Barcelona
 - **Work:** Coworking space in Poblenou / @22

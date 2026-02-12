@@ -2,11 +2,12 @@
 
 ## Protagonist
 
-**[NAME TBD]**
-- Mid-30s, software developer
-- Lives on 40-foot sailboat, Port Olímpic
+**Joris Verbeke**
+- 35, software developer (born 1992, Ghent, Belgium)
+- Lives on 40-foot Bavaria sailboat (*Zephyr*), Port Olímpic marina
 - Works from coworking in Poblenou
-- Nationality: TBD (expat? Spanish? Mixed?)
+- Nationality: Belgian (Flemish)
+- Languages: Dutch (native), English (fluent), French (functional), Spanish (conversational)
 - Flaw: Detachment—optimized away his ability to commit
 - Arc: Observer → Participant
 

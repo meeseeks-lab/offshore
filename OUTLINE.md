@@ -16,7 +16,7 @@ The protagonist isn't surprised by the AI revolution. He's complicit in it. He b
 
 ## The Protagonist
 
-**[NAME TBD]**, mid-30s, software developer.
+**Joris**, mid-30s, software developer.
 
 - Lives on a 40-foot sailboat in Port Olímpic, Barcelona
 - Works from a coworking space in Poblenou / @22
