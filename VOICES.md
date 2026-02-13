@@ -33,7 +33,7 @@ Voice assignments for multi-voice audiobook generation.
 |-----------|-------|-------|
 | **ANNA** | shimmer | Community manager, warm |
 | **YUKI** | nova | Japanese nomad, youthful |
-| **TOMAS** | fable | Older, struggling to adapt |
+| **TOMAS** | Edge TTS: es-ES-AlvaroNeural | Spanish, older, struggling to adapt |
 
 ### Marina
 | Character | Voice | Notes |

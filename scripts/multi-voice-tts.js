@@ -36,7 +36,7 @@ const VOICES = {
   // Coworking
   ANNA: 'shimmer',       // Soft female
   YUKI: 'nova',          // Using nova, could differentiate with rate
-  TOMAS: 'fable',        // Expressive, older
+  TOMAS: 'edge:es-ES-AlvaroNeural',  // Spanish, older - Edge TTS
   
   // Marina
   PACO: 'fable',         // Expressive, character voice
@@ -179,11 +179,31 @@ function getVoice(speaker) {
 }
 
 /**
- * Generate audio for a single segment using OpenAI TTS
+ * Generate audio for a single segment using Edge TTS (free)
+ */
+async function generateEdgeTTS(text, edgeVoice, outputPath) {
+  return new Promise((resolve, reject) => {
+    const proc = spawn('edge-tts', ['--voice', edgeVoice, '--text', text, '--write-media', outputPath]);
+    proc.on('close', (code) => {
+      if (code === 0) resolve(outputPath);
+      else reject(new Error(`edge-tts exited with code ${code}`));
+    });
+    proc.on('error', reject);
+  });
+}
+
+/**
+ * Generate audio for a single segment using OpenAI TTS (or Edge TTS for edge: voices)
  */
 async function generateSegmentAudio(segment, index, outputDir) {
   const voice = getVoice(segment.speaker);
   const outputPath = path.join(outputDir, `segment_${String(index).padStart(4, '0')}.mp3`);
+  
+  // Check if this is an Edge TTS voice
+  if (voice.startsWith('edge:')) {
+    const edgeVoice = voice.replace('edge:', '');
+    return generateEdgeTTS(segment.text, edgeVoice, outputPath);
+  }
   
   // Get API key
   const apiKey = execSync('pass show openai/api-key', { encoding: 'utf-8' }).trim();
@@ -197,6 +217,7 @@ async function generateSegmentAudio(segment, index, outputDir) {
   return new Promise((resolve, reject) => {
     const curl = spawn('curl', [
       '-s',
+      '--http1.1',
       'https://api.openai.com/v1/audio/speech',
       '-H', `Authorization: Bearer ${apiKey}`,
       '-H', 'Content-Type: application/json',
