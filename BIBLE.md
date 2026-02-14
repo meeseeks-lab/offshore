@@ -79,11 +79,11 @@ Too slow. EU attempts regulation in 2028-2029, but:
 ### David — The Old Friend
 - **Full name:** David [SURNAME TBD]
 - **Age:** Late 30s
-- **From:** Belgium (knew protagonist from before)
-- **Lives:** Suburbs of [Belgian city? Or moved elsewhere?]
-- **Profession:** Corporate developer, traditional employment
-- **Family:** Married, two kids
-- **Situation 2026:** Laid off. Team replaced by 3 people + AI stack.
+- **From:** Belgium, met Joris at KU Leuven (distributed systems lecture, age ~20)
+- **Lives:** Mechelen, Belgium (house with mortgage, €1,400/month)
+- **Profession:** Principal backend engineer at Systex (12 years), payment processing pipeline for Belgian municipal governments
+- **Family:** Married to Sofie, two kids: Lukas (5) and Mila (~2)
+- **Situation 2026:** Laid off. Backend team of 8 → 2 + AI orchestration layer. Three months' severance (ends September). 4,847 pull requests over his career. Sending applications, getting AI-written rejections. The "human oversight" role offered at €55K — a transitional position he sees through.
 
 **Arc:** Scramble → Denial → Reinvention (or failure)
 

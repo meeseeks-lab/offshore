@@ -1,7 +1,7 @@
 # OFFSHORE — Story So Far
 
 > **Purpose:** Running summary for continuity. Use this INSTEAD of re-reading all chapters.
-> **Last updated:** 2026-02-14 | **Chapters covered:** 1–4
+> **Last updated:** 2026-02-14 | **Chapters covered:** 1–5
 
 ---
 
@@ -16,6 +16,9 @@ Joris reviews an 847-line AI-generated PR in 42 seconds—the chapter's central 
 ### Chapter 3: Coworking (June 2026)
 Deep portrait of The Dock as a living organism — the coworking space as economic canary. Joris starts compulsively counting heads: 31 today (down from 50 eighteen months ago, 38 two weeks ago). **Three waves of members** catalogued: startups (shrank to single founders with AI agent stacks), freelancers (thinning steadily), remote employees (stable but unknowingly precarious). **Anna** gets her fullest treatment: 29, from near Xàtiva (Valencia province), six years hospitality before "community management," genuine warmth masking growing dread. Gold hoop earrings as her one personal declaration. She's preparing quarterly numbers for owners Rosa and Ferran: 26 paying members vs. 40 break-even, events down 40%. A corporate relocation company has offered to buy the space — "flexible enterprise hub," branded desks, no community. Anna's honest Christmas projection: 15, maybe 20. **Tomás** deepened: 53, ex-creative director (D&AD pencil), navy blazer daily (pocket square dropped in April — small surrender). Now doing Cursor tutorials. Kitchen confrontation: he built an AI-curated portfolio, sent it to 9 agencies, got 2 auto-replies (from AI) and 7 silences. Tells Joris "don't say give it time" — time isn't giving back. A job listing asks for his exact role but AI-native. **Yuki** sketched: 23-24, Tokyo, three hoodies, ceremonial matcha with bamboo whisk, token-gated content/community, more financially secure than most of the room. Generational divide made explicit: Tomás learns the tools, Joris is used by them, Yuki *is* them. **The sound of the space** has changed: less typing, more prompting, longer silences, tab-tab-tab of accepting AI suggestions. A day-pass "orchestrator" appears — one-man company running AI agents, needs no community, gone in two hours. **Key details:** canceled "Future of Creative Work" speaker (pivoted to AI coaching), Pixelcraft agency across the street closed in March, the menú del día lunch alone. **Closing:** Walk home, lottery ticket seller (*bon dia*), cockpit beer, recruiter email asking Joris to help companies "transition" (ouroboros), David's email still unread at 3 weeks. Notebook tally: 38 → 35 → 33 → 31. Final line: *"Not for long, though."*
 
+### Chapter 5: An Email From David (Mid-July 2026)
+Twenty-three days after David's email arrived, Joris finally replies. The email — subject "Quick question" — revealed David's layoff from Systex after twelve years: backend team of 8 cut to 2 plus AI orchestration layer. David calls eleven minutes after Joris's reply. The phone call is the chapter's emotional core. David tries to perform normalcy, fails. Key revelations: he was "principal engineer," maintained Belgium's municipal payment processing pipeline; the AI resolved in 12 seconds what took him an hour; he's sent 42 applications, got 2 AI-written rejections and 1 screen for a "human oversight" role at €55K. His severance runs out in September. His voice catches when he describes his last day — handing in his badge, walking through a lobby of people who didn't look up. He counted his career: 4,847 pull requests over 12 years. After hanging up, Joris sits alone in the cockpit and confronts the obvious corollary: if David can be cut, anyone can. For the first time, he does the math on his own savings — 8 months at current burn, 14 if he cuts everything. The Dock count: 17. The chapter ends in the V-berth, a loose halyard tapping like an unanswered question.
+
 ### Chapter 4: The Ones Who Leave Early (Late June – Early July 2026)
 Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the ones who leave early." Three waves of departure catalogued: solo freelancers first, small agencies second, remote employees third. **Lena leaves**—no goodbye, discovered by absence on a Tuesday. Her last message: a link to an AI design-systems tool with "This is what killed us." Joris starts approving PRs without reading them. **Tomás scene:** shows Joris his AI-curated portfolio—genuinely good curation, but invisible to clients. Response has been silence. Joris says "give it time," hates himself for it. **Marina contrast:** Paco grumbles about loose lines; Lars tells Joris "a boat that doesn't sail is just an expensive apartment." **Climactic scene:** Anna and Joris alone on the terrace, Friday evening, 18 people that day. The space may close by end of summer. Anna describes the changing *sound*—less typing, more prompting, longer silences. They toast: "To the ones who leave early." Joris's notebook tally: 34 → 18 in nine weeks. David's email: still unanswered, three weeks now. He batch-approves 11 PRs without looking. Ends on: "Eighteen. Not much room, though."
 
@@ -25,11 +28,11 @@ Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the on
 
 | Character | Status | Key Details |
 |-----------|--------|-------------|
-| **Joris** | Active, narrating | Belgian, 35, boat *Zephyr*, ~€800/day freelance, guilt increasing, David's email unanswered 3 weeks |
+| **Joris** | Active, narrating | Belgian, 35, boat *Zephyr*, ~€800/day freelance, guilt increasing, David's email answered (Ch5), now calculating own runway (8-14 months) |
 | **Anna** | Active, central | Community manager, 29, from near Valencia. Space may close. Increasingly vulnerable beneath warmth |
 | **Tomás** | Active, declining | 53, ex-ad creative (D&AD winner), blazer daily, YouTube tutorials, portfolio getting no response |
 | **Yuki** | Present but opaque | Japanese, 23-24, token-gated content, coming later/leaving earlier |
-| **David** | Off-screen | Old friend from KU Leuven, laid off, 2 kids, emailed 3 weeks ago, no reply from Joris |
+| **David** | Active (Ch5) | Old friend from KU Leuven, laid off from Systex (Mechelen), wife Sofie, kids Lukas (5) & Mila (~2), 4,847 PRs in 12 years, severance ends Sept, seeking work |
 | **Lena** | Departed (Ch4) | German UX designer, went back to Hamburg, no goodbye |
 | **Ravi** | Departed (Ch4) | Indian backend dev, vanished, keyboard still in closet |
 | **Paco** | Recurring color | Harbormaster, 60s, Catalan, cigarettes, seagulls, doesn't care about AI |
@@ -41,7 +44,7 @@ Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the on
 
 ## Open Plot Threads
 
-1. **David's unanswered email** — 3 weeks and counting. The pressure to respond is building. This is the thread most urgently needing resolution.
+1. **David's situation** — Email answered, call made (Ch5). David job-hunting, severance ends September. Joris promised to look for leads. Thread shifts from guilt-about-not-replying to guilt-about-still-having-a-job.
 2. **The Dock closing** — owners meeting imminent, break-even at 40, currently at 18. End of summer or Christmas.
 3. **Joris's unsustainable billing** — gap between hours billed and work done is widening. Someone will notice.
 4. **Tomás's arc** — portfolio failing, increasingly fragile. Heading toward a breaking point.
@@ -70,7 +73,8 @@ Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the on
 - **May 2026** — Chapters 1–2. Setup. Daily life, first layoff mentions, David's email arrives.
 - **June 2026** — Chapter 3. The Dock as ecosystem. Lena still present. Head count ~31.
 - **Late June–Early July 2026** — Chapter 4. Lena leaves. Count drops to 18. Anna reveals the space may close.
-- **Next:** Mid-to-late July 2026. Summer heat peak. Elena introduction? David confrontation?
+- **Mid-July 2026** — Chapter 5. David's email finally answered. The phone call. First personal impact of AI displacement.
+- **Next:** Late July–August 2026. Summer peak. Elena introduction? The blog post?
 
 ---
 
@@ -78,4 +82,4 @@ Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the on
 
 Joris is in the V-berth. He's just batch-approved 11 PRs without reading them, hasn't answered David's email in three weeks. His notebook tally runs down the margins: 34 → 18 in nine weeks. The party across the marina is winding down. Tomorrow Anna opens The Dock at 8:30, takes her breath, waits. Joris will be at Bar Ramón, watching through the window. Final line: *"Not much room, though."* — referring to both the notebook margins and everything else.
 
-**Emotional state entering Ch5:** Guilt compounding (David), helplessness (Tomás, Anna), the coworking dying around him, his own work increasingly performative. He hasn't sailed. He hasn't committed. He's witnessing and recording but not acting. The observer stance is becoming untenable.
+**Emotional state entering Ch6:** The observer stance has cracked. David's call forced direct engagement with the crisis — no more watching from a distance. Joris has done the survival math for the first time. Guilt has shifted from inaction (not replying) to complicity (still billing €800/day for 42-second reviews while David can't find work). The seed of fear is planted but unacknowledged. He promised David he'd look for leads — a commitment he may not be able to fulfill. The Dock at 17. He still hasn't sailed.
