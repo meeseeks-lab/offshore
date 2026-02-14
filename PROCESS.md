@@ -126,6 +126,74 @@ When writing reveals new details:
 
 ---
 
+## Chapter Generation Workflow (Sub-Agent)
+
+Each chapter is written by a spawned worker agent. Here's the optimized prompt template:
+
+### Phase 1: Research (~5 min)
+Before writing, the agent researches online:
+- **AI developments** relevant to the chapter's themes (new models, capabilities, company announcements)
+- **Futurist perspectives** — essays, predictions, think pieces on AI displacement
+- **Job market data** — layoffs, hiring freezes, industry shifts
+- **Barcelona/setting details** — anything location-specific that adds texture
+- **Technical accuracy** — verify any tech/coding/crypto details referenced
+- Save interesting findings to `/root/clawd/projects/offshore/research/ch<NN>-research.md`
+
+### Phase 2: Write (~10 min)
+Read these files (in order):
+1. `BIBLE.md` — world rules, characters, timeline
+2. `VOICES.md` — voice tagging format + character assignments
+3. `STORY-SO-FAR.md` — running recap of all previous chapters (**NOT** the raw chapters)
+4. Previous chapter draft (for continuity of ending → opening)
+5. `CHAPTERS.md` — for the current chapter's one-liner and what comes next
+
+Write the chapter:
+- ~4,000-5,000 words
+- Voice-tagged: `[NARRATOR]`, `[JORIS:mood]`, `[ANNA:mood]`, etc.
+- Weave in research findings naturally (no info dumps)
+- Match established tone/style
+- Save to `drafts/part-N/NN-slug.md` with frontmatter
+
+### Phase 3: Post-Write
+- Update `STORY-SO-FAR.md` with new chapter summary
+- Update `BIBLE.md` if new details were introduced
+- Note any continuity concerns
+
+### Phase 4: Audio (separate process)
+Audio generation runs separately to avoid context limits:
+```bash
+node scripts/multi-voice-tts.js drafts/part-1/NN-slug.md audio/chNN-slug.mp3
+```
+
+### Prompt Template
+```
+You're writing Chapter [N] of the novel OFFSHORE: "[Title]"
+
+STEP 1 — RESEARCH
+Search online for:
+- Recent AI developments relevant to [chapter themes]
+- [specific research needs for this chapter]
+Save findings to /root/clawd/projects/offshore/research/chNN-research.md
+
+STEP 2 — READ CONTEXT
+- /root/clawd/projects/offshore/BIBLE.md
+- /root/clawd/projects/offshore/VOICES.md
+- /root/clawd/projects/offshore/STORY-SO-FAR.md
+- /root/clawd/projects/offshore/drafts/part-1/[previous-chapter].md (last 500 words only for continuity)
+- /root/clawd/projects/offshore/CHAPTERS.md
+
+STEP 3 — WRITE
+[Chapter-specific brief: what happens, emotional beats, which characters appear]
+Requirements: ~4,000-5,000 words, voice-tagged, frontmatter
+Save to: /root/clawd/projects/offshore/drafts/part-1/NN-slug.md
+
+STEP 4 — UPDATE
+- Update STORY-SO-FAR.md with this chapter's summary
+- Update BIBLE.md if needed
+
+Do NOT generate audio. Do NOT send messages to Telegram.
+```
+
 ## Session Pattern
 
 Typical writing session:
