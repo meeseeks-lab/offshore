@@ -159,39 +159,59 @@ Write the chapter:
 - Update `BIBLE.md` if new details were introduced
 - Note any continuity concerns
 
-### Phase 4: Audio (separate process)
-Audio generation runs separately to avoid context limits:
-```bash
-node scripts/multi-voice-tts.js drafts/part-1/NN-slug.md audio/chNN-slug.mp3
-```
+### Three-Agent Pipeline
 
-### Prompt Template
-```
-You're writing Chapter [N] of the novel OFFSHORE: "[Title]"
+Each chapter uses three separate agents with clean context:
 
-STEP 1 — RESEARCH
+#### Agent 1: RESEARCH
+```
+Research for OFFSHORE Chapter [N]: "[Title]"
+
 Search online for:
 - Recent AI developments relevant to [chapter themes]
-- [specific research needs for this chapter]
-Save findings to /root/clawd/projects/offshore/research/chNN-research.md
+- Futurist perspectives on AI displacement, job market shifts
+- [chapter-specific research needs]
+- Barcelona/setting details if relevant
 
-STEP 2 — READ CONTEXT
-- /root/clawd/projects/offshore/BIBLE.md
-- /root/clawd/projects/offshore/VOICES.md
-- /root/clawd/projects/offshore/STORY-SO-FAR.md
-- /root/clawd/projects/offshore/drafts/part-1/[previous-chapter].md (last 500 words only for continuity)
-- /root/clawd/projects/offshore/CHAPTERS.md
+Save ALL findings to /root/clawd/projects/offshore/research/chNN-research.md
+Be thorough — this is the only research phase. The writing agent won't search.
+Do NOT write the chapter. Do NOT generate audio.
+Announce "Chapter [N] research complete" when done.
+```
 
-STEP 3 — WRITE
+#### Agent 2: WRITING
+```
+Write OFFSHORE Chapter [N]: "[Title]"
+
+Read these files:
+1. /root/clawd/projects/offshore/BIBLE.md
+2. /root/clawd/projects/offshore/VOICES.md
+3. /root/clawd/projects/offshore/STORY-SO-FAR.md
+4. /root/clawd/projects/offshore/drafts/part-1/[previous-chapter].md (last 500 words for continuity)
+5. /root/clawd/projects/offshore/CHAPTERS.md
+6. /root/clawd/projects/offshore/research/chNN-research.md (from research phase)
+
 [Chapter-specific brief: what happens, emotional beats, which characters appear]
-Requirements: ~4,000-5,000 words, voice-tagged, frontmatter
+
+Requirements: ~4,000-5,000 words, voice-tagged ([NARRATOR], [CHARACTER:emotion]), frontmatter
 Save to: /root/clawd/projects/offshore/drafts/part-1/NN-slug.md
+Update STORY-SO-FAR.md with new chapter summary
+Update BIBLE.md if new details introduced
 
-STEP 4 — UPDATE
-- Update STORY-SO-FAR.md with this chapter's summary
-- Update BIBLE.md if needed
+Do NOT generate audio. Do NOT search online.
+Announce "Chapter [N] draft complete — [title]" when done.
+```
 
-Do NOT generate audio. Do NOT send messages to Telegram.
+#### Agent 3: AUDIO
+```
+Generate audiobook for OFFSHORE Chapter [N].
+
+1. Read /root/clawd/projects/offshore/drafts/part-1/NN-slug.md
+2. Run: cd /root/clawd/projects/offshore && node scripts/multi-voice-tts.js drafts/part-1/NN-slug.md audio/chNN-slug.mp3
+3. Wait for completion, check output file size
+4. If >16MB, compress: ffmpeg -i audio/chNN-slug.mp3 -b:a 64k audio/chNN-slug-compressed.mp3
+5. Send the audio file (compressed if needed) to Jo on Telegram (target: 206639616)
+6. git add -A && git commit -m "Offshore Ch[N] audio" && git push
 ```
 
 ## Session Pattern

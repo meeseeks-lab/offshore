@@ -1,266 +1,325 @@
 # Chapter 3: Coworking
 
-**Status:** [DRAFT]  
-**Word count:** ~4,500  
-**Last edited:** 2026-02-13  
-**Timeline:** June 2026
+---
+
+[NARRATOR]
+I've started counting heads.
+
+Not consciously, not at first. But somewhere in the last few weeks it became a thing I do—walk through the glass doors of The Dock, nod at Anna behind the reception desk, scan the room, count. Today: thirty-one. The number settles into me like a weather reading. Thirty-one. Down from thirty-eight two weeks ago. Down from fifty when I first joined eighteen months back, when you had to book the phone booths a day in advance and the kitchen smelled permanently of someone's reheated curry.
+
+The Dock occupies the second floor of a converted textile factory on Carrer de Pallars, deep in Poblenou's 22@ district—the innovation quarter, as the city council branded it twenty-odd years ago when they rezoned the old industrial waterfront for tech. You can still see the original ceiling beams, blackened with a century of factory soot, now artfully lit by pendant Edison bulbs. Someone paid a designer good money to make industry look like inspiration. Exposed brick, poured concrete, Catalan vault ceilings. A café-bar that does genuinely excellent cortados. A terrace facing south toward the sea, though you can't quite see the water from here—just the tops of cranes at the port and, on clear days, the angular geometry of the W Hotel catching the light like a blade.
+
+I take my usual desk by the window. Third row, left side, next to the outlet that actually works. The view is a narrow street, a bike lane, and the façade of what used to be a web design agency called Pixelcraft. Their sign is still up. They closed in March. Four people, nice work, couldn't compete with what one person and Cursor can produce in an afternoon. Their office is dark now, a FOR RENT sign in Catalan and English taped to the glass. Nobody's called.
+
+My laptop opens. The Berlin client's Slack lights up—fourteen notifications, all from their AI pipeline. Automated PRs, automated test results, automated deployment summaries. I scan them the way you scan a weather forecast when you're not planning to sail. Habit, not intention. Three need my attention. I'll get to them after coffee.
 
 ---
 
-[NARRATOR] The Dock smells like coffee and ambition and something faintly electrical, like a server room with better ventilation. It occupies the ground floor of a converted textile factory on Carrer de Pallars, Poblenou, the kind of building that was a sweatshop in 1920, a ruin in 1990, and a "creative space" by 2015. The exposed brick is real. The Edison bulbs are not.
+[NARRATOR]
+Anna brings me a cortado without being asked. This is one of the things she does—remembers everyone's order, their name, their project, their mood. She's been doing it for two years now, since The Dock opened, and she does it with a naturalness that makes you forget it's a skill. Most people here have never worked in hospitality. Anna has. Six years in restaurants and hotels near Valencia before she pivoted to "community management," which is what we call hospitality when it happens in a building with WiFi and standing desks.
 
-[NARRATOR] I've been coming here for two years. Long enough to have my own desk—third row, window side, the one with the wobbly monitor arm nobody's fixed. Long enough to know that the bathroom on the left runs hot and the one on the right doesn't flush properly on the first try. Long enough to have watched three waves of people cycle through, each wave a little different from the last.
+[ANNA]
+"Thirty-one today," she says, setting down the cup. "Not bad for a Monday."
 
-[NARRATOR] The first wave was startups. Real ones, with pitch decks and burn rates and founders who said "disrupt" without irony. Most of them are dead now. The second wave was freelancers—designers, developers, copywriters—people like me who wanted the structure of an office without the politics of one. We're still here, mostly. The third wave is harder to categorize. Remote workers from companies that no longer have offices. AI consultants, whatever that means. People who need a place to sit that isn't their apartment because their apartment is making them crazy.
+[NARRATOR]
+She says it brightly, the way she says everything—warm, inclusive, the vocal equivalent of an open door. But she's been tracking the numbers too. I can tell because she used to never mention them.
 
-[NARRATOR] The third wave is growing. The first two are shrinking.
+[JORIS]
+"Not bad," I agree.
 
----
+[NARRATOR]
+We both know forty is break-even. The owners—a Catalan couple who made money in logistics software and wanted to "give back to the ecosystem"—run the numbers quarterly. Forty consistent members covering desk fees, meeting room bookings, event revenue. Below forty, you start eating into reserves. Below thirty, you have a conversation nobody wants to have.
 
-[NARRATOR] Anna opens the space at 8:30 every morning. I know this because I've watched her do it two hundred times from across the street, through the window of Bar Ramón, where I buy my first coffee because it costs €1.40 and The Dock's coffee costs €0 but tastes like punishment.
+Anna is twenty-nine, from a small town near Xàtiva whose name I can never quite remember—she's told me three times. She has dark curly hair she pins up with a pencil, and she wears earrings that are always slightly too large, as if she's compensating for the professional neutrality of everything else about her appearance. Black jeans, Dock-branded polo, clean white sneakers. The earrings are her one declaration: today, oversized gold hoops that catch the morning light every time she turns her head.
 
-[NARRATOR] She unlocks the glass door, flips the lights in sequence—main floor, kitchen, meeting rooms, terrace—then stands at the front desk and takes a breath. Every morning, the same breath. Like she's preparing for something.
+She moves on to the next desk, greeting Marta—a content strategist who's been here since the beginning but who I've noticed lately spends most of her time on LinkedIn rather than working. Marta's smile is tight. She had three clients in January. She has one now, and they're renegotiating.
 
-[ANNA:bright] "Morning, Joris. You're early."
-
-[JORIS:casual] "Bar Ramón had a line."
-
-[ANNA:warm] "Lies. You're always early. You just pretend it's accidental."
-
-[NARRATOR] She's right. I like The Dock when it's empty. The hour between 8:30 and 9:30, before the noise builds, when the space is just potential energy. Sixty desks, sixty chairs, sixty possible people, none of them here yet. It's the only hour the place feels like a promise instead of an autopsy.
-
-[NARRATOR] Anna is twenty-nine and from somewhere near Valencia—Gandía, I think, though I might be inventing that. She studied hospitality management, worked at a boutique hotel in Sitges for three years, then pivoted to "community management" when she realized hotels were seasonal misery and coworking spaces were year-round misery with better hours.
-
-[NARRATOR] She's good at her job. Really good. She knows everyone's name, everyone's project, everyone's coffee order. She remembers birthdays and allergies and which freelancers hate sitting near which other freelancers. She organizes events—talks, workshops, "networking drinks" that are really just an excuse to open wine at 6 PM—and she does it all with a warmth that feels genuine because, as far as I can tell, it is genuine.
-
-[NARRATOR] The problem is that her job is disappearing, and she knows it.
-
-[NARRATOR] Not from AI. Not directly. Her job is disappearing because the people who fill the desks are disappearing. Community management requires a community, and communities require people, and people require reasons to leave their apartments. Every month, the reasons get fewer.
+I sip the cortado. It's perfect. Anna always gets it right.
 
 ---
 
-[NARRATOR] By 10 AM, the day shift has arrived. I do my morning count—a habit I started three months ago, not consciously, more like a tic. Today: thirty-one people. Last Tuesday it was thirty-four. The Tuesday before that, twenty-eight, but it was raining and rain always costs five or six bodies.
+[NARRATOR]
+The Dock, like most coworking spaces, sells a story. The story goes like this: independent professionals, liberated from the cubicle, come together in a beautiful shared space where serendipity breeds collaboration and everyone's building something meaningful. The brochure literally says "Where Ideas Collide." There's a mural by the entrance—abstract splashes of color over a grid pattern—commissioned from a local artist who, last I heard, is now doing AI-assisted murals for half the price and twice the output.
 
-[NARRATOR] The regulars are easy to spot. We're the ones who don't look around when we sit down, who know exactly how far to push our chairs back without hitting the person behind us, who can navigate the kitchen with our eyes closed.
+The reality of a coworking space is more like a tide pool. Populations shift. Species come and go. Some are permanent fixtures—the anemones clinging to rock—and some wash in for a season and vanish. You learn to read the ecosystem by who's there, who's not, and how long the silences stretch between keyboard clicks.
 
-[NARRATOR] Yuki is at her usual spot near the plant wall—the living green thing that Anna installed six months ago and now spends forty minutes a day keeping alive, misting it and whispering to it like a mother with a colicky infant. Yuki has her headphones on, the big over-ear kind that say "don't talk to me" in every language. She's typing fast, which means she's writing copy, not coding. When she codes, she types slow and stares at the ceiling between keystrokes.
+Three waves of members have passed through The Dock since I joined.
 
-[NARRATOR] I've never asked Yuki what she does, exactly. She arrived from Tokyo in January, took a hot desk, and within a week had migrated to the same spot every day with the quiet territorial efficiency of a cat choosing its sunbeam. She's twenty-three or twenty-four, wears the same rotation of three oversized hoodies, and drinks more matcha than should be medically advisable.
+The first wave was startups. Two, three, four-person teams with names like Synqra and Llevar and BuildPort. They'd take the glass-walled meeting rooms on monthly contracts, fill them with whiteboards covered in user flows, and burn through runway with the focused intensity of people who believe the future is a product they haven't shipped yet. Most of them are gone. Not because they failed in the traditional startup way—no money, no traction—but because the math changed. Why hire three developers when Devin or Claude Code can do the scaffolding? Why pay a UX designer when the AI generates forty wireframe variants in the time it takes to brief a human? The startups that survived didn't grow. They shrank. A team of four became a founder with a laptop and an agent stack. They don't need a coworking space. They need a café with decent WiFi.
 
-[NARRATOR] She's also, I'm fairly certain, making more money than anyone else in this room.
+The second wave was freelancers. My people, nominally. Developers, designers, copywriters, marketing consultants. We're the backbone of any coworking space because we pay month-to-month, we're reliable, and we buy the coffee. The freelancer population peaked here around September 2025—I remember because Anna threw a "fifty members" party on the terrace and we drank cava and someone played guitar badly. Since then, the thinning has been steady. Not dramatic. Not a cliff. More like a beach at low tide—you don't watch the water leave, you just look up one day and the sand stretches further than you remember.
 
-[NARRATOR] I overheard her on a call once—not eavesdropping, the desks are just close—talking about "token-gated content" and "community revenue share" and numbers that made my freelance rates look quaint. She's building something in the intersection of AI and crypto and content that I don't fully understand, and I suspect that's the point. The next economy isn't designed to be legible to people who came up in the old one.
+The third wave is remote employees. People with real jobs at real companies, working from Barcelona because their employer is in Stockholm or Berlin or San Francisco and doesn't care where they sit as long as the Slack messages come through. They're the most stable revenue for The Dock because their companies often pay the desk fees. But they're also the most precarious, in a way they don't yet understand. When the layoffs come—and they're coming, have been coming—the remote worker is always first. Out of sight, out of org chart, out of a job.
 
----
-
-[NARRATOR] Tomás arrives at 10:15, same as every day. He hangs his jacket on the back of his chair—a blazer, always a blazer, the armor of a generation that dressed for work because work was a place you went—and opens his laptop with the deliberate patience of someone defusing a bomb.
-
-[NARRATOR] He has a new browser tab open. I can see it from here: a YouTube thumbnail with a man in a polo shirt pointing at a screen. "Master AI Marketing in 30 Days." Tomás has been mastering AI marketing for about ninety days now. The goalposts keep moving.
-
-[NARRATOR] Three desks away, a guy I don't recognize—new, third wave—is having a video call with his camera off. His voice carries more than he thinks.
-
-[NEW_GUY:stressed] "I understand the timeline, but the model keeps hallucinating the product specs. We can't ship this to—yes, I know, but—okay. Okay. I'll fix it."
-
-[NARRATOR] He hangs up and stares at his screen. I recognize the stare. It's the stare of someone who's been told to fix something the AI broke, by someone who doesn't understand what the AI does, for a deadline set by someone who thinks AI makes everything faster.
-
-[NARRATOR] Welcome to The Dock.
+Thirty-one people today. I try not to wonder which wave each belongs to.
 
 ---
 
-[NARRATOR] Lunch is a migration pattern. Between 1 and 2 PM, The Dock empties by half as people scatter to their preferred spots within a four-block radius. The serious ones go to Cal Pep if they're celebrating, or the menú del día place on Pujades if they're not. The health-conscious ones get açaí bowls from the place that used to be a hardware store. The broke ones eat tupperware in the kitchen, which is fine, except someone keeps microwaving fish and the resulting Cold War has been simmering for weeks.
+[NARRATOR]
+Tomás arrives at ten-fifteen, which is late for him. He used to be here by eight-thirty, blazer on, coffee in hand, laptop open to whatever tutorial he was working through. A man with a schedule, even if the schedule was learning things that might already be obsolete by the time he learned them.
 
-[NARRATOR] I do the menú del día. Twelve euros, three courses, bread, water, wine if you want it. Today the first course is a gazpacho that tastes like summer distilled into a bowl—tomato, cucumber, garlic, sherry vinegar, olive oil from somewhere that takes olive oil seriously. The second course is lomo de cerdo with patatas panaderas, pork loin and sliced potatoes slow-cooked with onions until everything is soft and golden and smells like someone's grandmother's kitchen.
+He's fifty-three. I know this because he told me once, unprompted, in the kitchen, in the way that people share their age when they're worried it explains too much. Fifty-three, a career in advertising—creative director, awards, the whole trajectory. D&AD pencil. Cannes Lions. He moved from Madrid to Barcelona five years ago for a fresh start at a boutique agency. The agency folded in 2025. Not because the work was bad. Because the clients discovered they could generate campaigns with Midjourney and GPT and a junior account manager who knew how to prompt.
 
-[NARRATOR] I eat with Lena, a UX designer from Hamburg who's been at The Dock longer than me. She's one of the few people I'd call a friend here, mostly because she's honest in the way only Germans can be—not rude, just unwilling to pretend.
+Tomás took it hard. Then he took a coworking membership and started teaching himself Python, then React, then gave up on both and moved to "AI-assisted design workflows," which is what you call it when you're learning to use the tools that replaced you. He watches YouTube tutorials with the volume low and his reading glasses pushed up on his forehead, squinting at code he half-understands, and there's something about his posture—the careful, upright dignity of a man who put on a blazer to sit at a hot desk—that makes my chest tight every time I notice it.
 
-[LENA:matter-of-fact] "They laid off the whole Berlin office."
+Today the blazer is navy. The pocket square is gone—he stopped wearing those around April, a small surrender I'm probably the only one who clocked. He sets up at the long communal table, the one by the kitchen, because his preferred desk—second row, right side—is where Marta now sits. He didn't fight for it. Tomás doesn't fight for things. He adjusts.
 
-[JORIS:careful] "The startup? The fintech one?"
+[TOMAS]
+"Buenos días," he says as he passes my desk.
 
-[LENA:matter-of-fact] "Eighty people. The CEO did it on a Zoom call. Fifteen minutes. He read from a script the AI probably wrote for him."
+[JORIS]
+"Buenos días, Tomás."
 
-[JORIS:quiet] "Jesus."
+[TOMAS]
+"¿Qué tal?"
 
-[LENA:dry] "The script was well-structured, apparently. Clear messaging, empathetic tone. Someone rated it four stars on Glassdoor."
+[JORIS]
+"Bien, bien. ¿Y tú?"
 
-[NARRATOR] She takes a sip of wine. It's Tuesday. Nobody at the menú del día place judges you for wine on Tuesday.
+[TOMAS]
+"Tirando."
 
-[LENA:serious] "It's getting closer, Joris. Every week it's someone I know. First it was acquaintances—someone's friend, someone's former colleague. Now it's people I've worked with. People I've had dinner with."
+[NARRATOR]
+*Tirando.* Getting by. Pulling through. It's the most honest answer in Spanish—neither good nor bad, just the acknowledgment of continued existence. Tomás says it every morning now. In January he used to say *genial*.
 
-[JORIS:hesitant] "Are you worried? About your own—"
-
-[LENA:flat] "UX design? The AI can generate fifty wireframes while I'm still opening Figma. Of course I'm worried."
-
-[NARRATOR] She pauses, fork halfway to her mouth.
-
-[LENA:quiet] "The thing is, I used to tell myself the AI couldn't do what I do. It could make wireframes, sure, but it couldn't understand the user. It couldn't empathize. It couldn't do the research, the interviews, the—" She sets down her fork. "Then last month a client showed me a user research report generated entirely by AI. Synthetic interviews based on their analytics data. Persona development. Journey maps. It was better than mine. Not different—better."
-
-[JORIS:quiet] "What did you do?"
-
-[LENA:bitter] "I invoiced them for the month and started updating my LinkedIn."
-
-[NARRATOR] We finish lunch in the kind of silence that isn't uncomfortable, just heavy. Two people carrying the same weight, briefly acknowledging it, then standing up and walking back to carry it some more.
+He opens his laptop. I catch a glimpse of his screen before I look away: a Cursor tutorial, "Building Your First AI Agent." The video is forty-three minutes long. Two months ago he was on "Introduction to HTML5." The acceleration of his curriculum mirrors the acceleration of the technology. He's chasing a moving target, and the target is moving at a speed that makes the chase itself feel cruel.
 
 ---
 
-[NARRATOR] The afternoon at The Dock has its own rhythm, different from the morning. The morning is energy—arrivals, caffeine, the illusion of possibility. The afternoon is friction—the slow grind of reality against intention.
+[NARRATOR]
+Yuki appears around eleven, which is standard. She has a rhythm that doesn't map to European working hours—she's usually online until three or four in the morning, Tokyo time aligned with some part of her professional life that none of us fully understand. She's twenty-three or twenty-four, from somewhere in Tokyo that she describes only as "the boring part," and she's been in Barcelona since February, riding the tail end of Spain's digital nomad visa wave.
 
-[NARRATOR] Anna is on the terrace, setting up for a talk scheduled at 5 PM. The speaker is a "future of work consultant," which is a job title that didn't exist three years ago and will probably not exist three years from now. The topic: "Thriving in the Age of AI." The irony could cut glass.
+She owns, as far as I can tell, three hoodies and one pair of very expensive headphones. Today it's the sage-green hoodie, the Beyerdynamic cans around her neck, and a matcha latte she made herself at the kitchen counter with a precision that borders on ceremony. She has her own matcha powder—ceremonial grade, ordered from Japan—and a small bamboo whisk she keeps in her desk drawer. Nobody comments on this anymore. It's just a Yuki thing.
 
-[NARRATOR] I watch her arrange chairs in a semicircle, test the projector, check the microphone. She does this with the focus of someone building a cathedral. Twelve chairs. She used to set up thirty.
+What Yuki does for money is the kind of question that coworking spaces teach you not to ask too directly. The acceptable version is "What are you working on?"—which she answers with a vague smile and something about "content" or "community." I've gathered fragments: she runs a token-gated newsletter, or maybe a Discord, or maybe both. Something that involves a small, paying audience and a deep understanding of creator economics. She doesn't talk about clients or deadlines or invoices. She talks about "drops" and "access" and "alignment."
 
-[ANNA:casual] "You coming to the talk?"
+She makes more money than most people in this room. I'm fairly sure of this, though I couldn't prove it. There's a particular quality of relaxation that comes from financial security—not wealth, necessarily, but the absence of financial anxiety—and Yuki has it. She moves through the space like someone who chose to be here, not someone who needs to be.
 
-[JORIS:hesitant] "Maybe. What's his angle?"
+[YUKI]
+"Joris-san." She nods as she passes, matcha in hand.
 
-[ANNA:neutral] "The usual. Adapt, upskill, find your unique human value proposition."
+[JORIS]
+"Morning, Yuki."
 
-[JORIS:dry] "Ah. The 'just learn to code' speech, but in reverse."
+[NARRATOR]
+She settles at the far end of the room, near the window that faces the courtyard, puts on her headphones, and disappears into whatever she's building. Her typing is almost silent—she uses a laptop keyboard, no mechanical clacker—and from a distance she could be meditating or sleeping. But her screen, when I accidentally catch it on the way to the kitchen, is always alive: terminals, dashboards, chat interfaces I don't recognize. She's not behind. She might be ahead.
 
-[ANNA:laughing] "Pretty much." She pauses, adjusts a chair. "But people need to hear something, Joris. Even if it's not the whole truth. They need to believe there's a path."
-
-[JORIS:quiet] "Is there?"
-
-[NARRATOR] She looks at me for a long moment, and I see something behind the warmth—a calculation, a weighing of what to say and what to protect.
-
-[ANNA:honest] "I don't know. I really don't. But I know that if I stop pretending there is, this place dies. And right now, for the people who come here every day, this place is the only structure they have left."
-
-[NARRATOR] She goes back to arranging chairs. I go back to my desk. Neither of us has said anything that helps.
+The generational thing is hard to ignore. Tomás, at fifty-three, is learning to use the tools. I, at thirty-five, am being used by the tools—augmented, accelerated, gradually hollowed out. Yuki, at twenty-three, doesn't distinguish between herself and the tools. There's no before and after for her. There's no mourning. The AI isn't something that happened to her world. It *is* her world, the only one she's ever worked in, and she navigates it with the fluency of a native speaker in a room full of people consulting phrasebooks.
 
 ---
 
-[NARRATOR] At 4:30, I notice the desk across from mine is empty. It's been empty all day, actually, but I'm only noticing now. That desk belongs to Ravi—Indian, backend developer, been here since before me. Quiet guy, always had two monitors and a mechanical keyboard that sounded like rain on a tin roof. He was reliable the way furniture is reliable: you stopped seeing him because he was always there.
+[NARRATOR]
+Lunch is menú del día at the place on Carrer de Pujades—ten euros fifty for bread, first course, second course, dessert, and a glass of wine that's perfectly acceptable if you don't think about it too hard. I eat alone more often now. Not by choice, exactly, but by arithmetic: fewer people at The Dock means fewer people to eat with, and the ones who remain tend to eat at their desks, hunched over a screen, maximizing billable minutes because the billable minutes are getting harder to find.
 
-[NARRATOR] I check the Slack. Nothing from Ravi in four days. His status is a green dot, which means nothing—everyone's status is a green dot, set-and-forget.
+Today I sit at the counter and read the news on my phone. The big story is a Cognition Labs fundraise—Devin, the autonomous AI developer, just closed a Series C at a valuation that would have seemed insane two years ago and now seems obvious. The AI can autonomously complete forty-seven percent of GitHub issues in benchmarks. The article quotes a CTO: "We're not replacing developers. We're redefining what development means." It's the kind of sentence that sounds generous until you realize "redefining" is doing the work that "replacing" is too honest to do.
 
-[JORIS:casual] "Anna, has Ravi been in this week?"
+I think about the forty-second PR review from last week. Eight hundred and forty-seven lines of generated code, scanned and approved in forty-two seconds. The code was fine. Better than fine—it was clean, well-structured, properly tested. It was the kind of code that a mid-level developer would have spent two days writing, and it took the AI four minutes and me forty-two seconds. I billed the client for an hour.
 
-[ANNA:hesitant] "Ravi? No, I... I don't think so. Let me check the access log."
+The billing thing is the part I don't talk about. Not with Anna, not with Tomás, not with anyone. The gap between the time I spend and the time I invoice is widening every week, and I know—I *know*—that at some point the gap will become visible. A client will notice that a week's worth of billable hours produced three weeks' worth of output. Or they'll stop hiring me and discover that the AI can do the reviewing too. The human-in-the-loop is a comfort blanket, not a requirement. I'm the checkout clerk watching the self-service machines go in.
 
-[NARRATOR] She pulls up something on her screen, scrolls.
-
-[ANNA:quiet] "Last badge-in was Thursday."
-
-[JORIS:careful] "Is he traveling, or—"
-
-[ANNA:somber] "I don't know. He didn't say anything."
-
-[NARRATOR] We look at each other. This is the new etiquette, the one no one wrote down. When someone stops showing up, you don't ask too loudly. You don't call. You wait, and either they come back with a story about a trip or a cold, or they don't come back at all, and after a week or two someone else takes the desk and you adjust the head count downward and that's that.
-
-[NARRATOR] I saw it happen with Adriana in March. With the two guys from the crypto startup in April. With the German couple who were building a "sustainable marketplace" that turned out to be two people and a lot of Notion pages.
-
-[NARRATOR] People don't announce their departure. They just thin out, like fog.
+The wine is a Garnacha from Tarragona. I drink it slowly.
 
 ---
 
-[NARRATOR] The "Thriving in the Age of AI" talk draws nine people. Anna counted on twelve. The speaker is a man in his forties with good shoes and a slide deck heavy on stock photos of diverse people smiling at laptops.
+[NARRATOR]
+Afternoon. The Dock has a rhythm to its days that I've come to know the way you know the movement of tides—not by the clock but by the quality of light and sound. Morning is arrival energy: doors opening, greetings, the espresso machine's industrial hiss. Late morning is the productive hum—keyboards, low phone calls, the occasional burst of someone's video call bleeding through their headphones. Early afternoon, post-lunch, is the quiet time. People are back but sluggish, the cortado hasn't kicked in yet, and the Barcelona sun is doing its thing through the south-facing windows, laying gold rectangles across the concrete floor.
 
-[NARRATOR] He says "synergy" twice. He says "human-centric" four times. He uses the phrase "augmented intelligence" like it's a life raft. His central thesis: AI won't replace you, but a person using AI will replace a person who doesn't. Learn the tools. Lean into your humanity. Find the gaps.
+This is when I notice the sound.
 
-[NARRATOR] Tomás is in the front row, taking notes on paper. Actual paper, a Moleskine notebook, handwriting that's neat and small. He writes down everything. He nods at the right moments. He asks a question about "reskilling programs" and the speaker gives an answer that contains zero information and Tomás writes that down too.
+Or rather, the change in sound. Because The Dock sounds different now than it did a year ago, and the difference is subtle but unmistakable once you hear it. There's less typing. Less of that continuous, mechanical-keyboard clatter that used to be the white noise of any coworking space. In its place: longer silences. The soft murmur of people talking to their screens—prompting, not coding. The occasional click-click-click of someone tabbing through AI suggestions in Cursor, accepting code faster than they can read it. Tab, tab, tab. The sound of approval without comprehension.
 
-[NARRATOR] I sit in the back, arms crossed, not taking notes. Not because I'm above it—because I've heard this talk thirty times. Different speaker, same deck, same hope sold in slightly different packaging. The message hasn't changed in two years: adapt or die. It was wrong then and it's wrong now. The truth is: adapt *and* die, just slower.
+And more phone calls. More video calls. More people managing things—managing AI, managing workflows, managing the gap between what the machine produces and what the client expects. Less making. More supervising. The shift is audible if you sit still long enough.
 
-[NARRATOR] After the talk, there's wine. Anna pours generously—she always does, compensation for the diminishing returns—and people cluster in the way people do when they need to believe they're part of something.
+I sit still long enough.
 
-[NARRATOR] The speaker corners me near the cheese plate.
+At three-fifteen, a man I don't recognize comes through the door. Mid-forties, expensive sneakers, a messenger bag that costs more than Tomás's monthly desk fee. He talks to Anna for a few minutes, takes a day pass, and sets up at the hot-desk area near the entrance. I watch him open his laptop: a thirty-inch MacBook—the big one—and immediately launch what looks like a project management dashboard. He doesn't code. He doesn't design. He moves cards from one column to another, and occasionally he opens a chat window and types something that makes a new card appear. He's orchestrating. He is, as far as I can tell, a one-man company running multiple AI agents, and he's doing it from a hot desk with a day pass, and in two hours he'll be gone and he'll have produced more output than half this room produces in a week.
 
-[SPEAKER:enthusiastic] "What do you do?"
-
-[JORIS:neutral] "Software development."
-
-[SPEAKER:interested] "Oh, perfect. So you're right at the frontier. How are you finding the AI tools in your workflow?"
-
-[JORIS:flat] "They do my job."
-
-[SPEAKER:laughing] "Ha! Well, they augment—"
-
-[JORIS:quiet] "No. They do my job. I review what they produce. It takes seconds. I bill hours for it because the clients haven't figured out what's happening yet. When they do, I'm done."
-
-[NARRATOR] His smile falters for exactly one second—the flicker of a man who knows the truth but has built a career on not saying it—then reconstitutes itself.
-
-[SPEAKER:careful] "Well, that's where the human creativity comes in, right? The strategic vision, the—"
-
-[JORIS:flat] "The AI does that too. It just hasn't been given permission yet."
-
-[NARRATOR] He excuses himself to talk to someone more optimistic. I eat a piece of manchego and wonder why I do that—why I say the quiet part loud and then feel bad about it. It doesn't help anyone. Tomás heard me, I think. I hope he didn't.
+This is the new coworking demographic. Not the freelancer building a client base. Not the startup burning through seed money. The orchestrator. The conductor of a machine symphony. He doesn't need community. He doesn't need collaboration. He needs a chair, a screen, and reliable internet. He could do this from a hotel lobby. He could do this from a park bench with a hotspot. The Dock, with its Edison bulbs and its exposed brick and its community events and its Anna, is solving a problem he doesn't have.
 
 ---
 
-[NARRATOR] By 7 PM, The Dock is almost empty. The event stragglers have gone. Yuki left sometime during the talk—her spot is vacant, headphones coiled on the desk like a sleeping snake. Tomás left without saying goodbye, which is either his normal or a sign. Miguel, the phone-starer from last week, is still here, still staring, and I have the uncharitable thought that he might have nowhere else to go.
+[NARRATOR]
+Four o'clock. Tomás is in the kitchen. I know this because I can hear the coffee machine—he uses the one that makes espresso, not the filter pot—and because Tomás in the kitchen at four o'clock has become one of those coworking rhythms, like Anna's morning greeting or Yuki's eleven o'clock matcha. He takes his break with precision, as if the break itself is work, which in some sense it is: the break is where Tomás processes whatever he's just failed to learn.
 
-[NARRATOR] Anna is cleaning up. Folding chairs, stacking glasses, collecting the wine bottles—one empty, one still half full, a ratio that says something about the evening. I help because it's the right thing to do and because it delays the walk home.
+I go to refill my water bottle. He's standing by the counter, espresso in hand, staring at his phone with the expression of someone reading bad news that isn't quite bad enough to react to.
 
-[ANNA:tired] "Thanks."
+[TOMAS]
+"Joris. Can I ask you something?"
 
-[JORIS:casual] "Sure."
+[JORIS]
+"Sure."
 
-[ANNA:quiet] "Joris?"
+[TOMAS]
+"This—" He turns his phone toward me. It's a job listing. *Creative Director, AI-Native Brand Agency, Barcelona.* The requirements include "fluency in Midjourney, DALL-E, Runway, and Sora," "experience managing AI creative workflows," and—the one that would have been comedy a year ago—"portfolio of AI-generated campaigns."
 
-[JORIS:casual] "Yeah?"
+[TOMAS]
+"This is my job," he says. Not angry. Flat. "This is my job, but it's not my job. They want someone who does what I did, but with the machines. And I can learn the machines—I *am* learning the machines. But they don't want someone who learned. They want someone who grew up with them."
 
-[ANNA:hesitant] "How many people do you think we'll have by Christmas?"
+[NARRATOR]
+He takes a sip of espresso. His hand is steady. I've noticed that about Tomás—his hands are always steady, even when his voice isn't. Adman's hands. Presentation hands. Decades of holding a clicker in a boardroom and never letting them see you shake.
 
-[NARRATOR] I fold a chair. Then another. The mechanism is satisfying—the click of metal locking into place, the certainty of something that either opens or closes and doesn't pretend to be something in between.
+[TOMAS]
+"I built a portfolio. With the AI tools, like you suggested. Good work—I think it's good work. The curation, the art direction, that's still mine. The eye is still mine. But I sent it to nine agencies and I got two auto-replies and seven silences." He pauses. "The auto-replies were from AI. I could tell."
 
-[JORIS:honest] "Twenty. Maybe twenty-five on good days."
+[JORIS]
+"The market's—"
 
-[ANNA:quiet] "The break-even is forty."
+[TOMAS]
+"Don't." He says it gently, but it lands. "Don't say the market is tough. Don't say give it time. I know you mean well, Joris, but I've been giving it time since September and time is not giving anything back."
 
-[NARRATOR] I don't say anything. She doesn't need me to.
+[NARRATOR]
+I don't say anything. What is there to say? He's right. The market isn't tough—that implies it will un-tough, that there's a cycle, that seasonal adjustment will correct the curve. The market has structurally changed. The job listing on his phone isn't asking for a creative director. It's asking for an AI operator who happens to know what good creative looks like. That's a different person. It might not be Tomás. It might not even be a person at all, in eighteen months.
 
-[ANNA:determined] "I've been talking to the owners about converting some desks to meeting rooms. Hourly rental. Companies that don't have offices anymore but need a place for quarterly meetings. Could bring in enough to cover the gap."
+[TOMAS]
+"Perdona." He straightens. Puts the phone away. "Monday afternoon. Too much espresso."
 
-[JORIS:warm] "That's smart."
+[JORIS]
+"Tomás—"
 
-[ANNA:tired] "It's survival. There's a difference."
+[TOMAS]
+"I know. I know." He rinses his cup, sets it on the rack. "See you tomorrow."
 
-[NARRATOR] She ties off the garbage bag with a knot that's more aggressive than necessary. I take it to the bins out back, through the courtyard with its optimistic lemon tree and its less optimistic recycling situation.
+[NARRATOR]
+He goes back to his desk. Opens the Cursor tutorial. Puts on his reading glasses. The blazer is slightly too warm for June, but he doesn't take it off. I wonder if the blazer is the last thing he'll give up. I wonder what I'll give up, when it's my turn. What's my blazer?
+
+---
+
+[NARRATOR]
+Five-thirty. The Dock is winding down. The day-pass orchestrator left an hour ago, his hot desk already wiped clean by Anna, no trace. A few people linger—deadline workers, the ones who stay late because the apartment is small and the roommates are loud, the ones who stay late because going home means admitting the day is over and the day didn't produce enough.
+
+Anna is at the reception desk, updating something on her screen. I stop on my way out.
+
+[JORIS]
+"How's the event calendar looking?"
+
+[ANNA]
+"Thin." She says it with a smile that doesn't reach past her mouth. "I had a speaker lined up for Thursday—'The Future of Creative Work.' He canceled. Said he's pivoting to AI coaching and his schedule is packed."
+
+[JORIS]
+"Ironic."
+
+[ANNA]
+"Everything is ironic now." She leans back. "I've been putting together the quarterly numbers for Rosa and Ferran." The owners. "They're going to ask about projections."
+
+[JORIS]
+"What are you going to tell them?"
+
+[ANNA]
+"The truth. Twenty-six paying members as of this week. Thirty-one people today, but five are day passes or trial weeks. Event bookings are down forty percent from Q1. The terrace rental for that fintech thing fell through—they're doing everything remote now."
+
+[NARRATOR]
+She recites the numbers with the practiced calm of someone who's been rehearsing the conversation. Anna is good at this—the hospitality training, the smile-and-serve, the ability to deliver bad news in a way that sounds like a problem to be solved rather than a verdict. But I've known her long enough to see the tension in her jaw, the way she clicks her pen against the desk when she's thinking about something she doesn't want to say.
+
+[JORIS]
+"Where's break-even?"
+
+[ANNA]
+"Forty. You know that."
+
+[JORIS]
+"I know that."
+
+[ANNA]
+"Twenty-six is not forty, Joris."
+
+[JORIS]
+"No."
+
+[NARRATOR]
+A pause. Outside, someone's riding a skateboard down Carrer de Pallars, the wheels grinding on asphalt. The sound carries up through the open window and fills the space between us.
+
+[ANNA]
+"I had a call with a corporate relocation company. They want to know if we'd consider a buyout. Turn the space into a 'flexible enterprise hub.' Branded desks, corporate clients only, six-month minimums."
+
+[JORIS]
+"That's not The Dock."
+
+[ANNA]
+"No. But it might be what keeps the lights on."
+
+[NARRATOR]
+I think about the mural by the entrance. *Where Ideas Collide.* I think about the cava party in September, the guitar, Anna's laugh carrying across the terrace. I think about Tomás putting on his blazer every morning. I think about Yuki's matcha whisk in the desk drawer. These are not things a flexible enterprise hub needs.
+
+[JORIS]
+"What do you want to happen?"
+
+[ANNA]
+She looks at me for a moment, and I see something behind the professional warmth—not desperation, not yet, but the shadow of it. The awareness that this place she's built, this community she holds together with cortados and name-remembering and events and warmth, is contracting around her.
+
+[ANNA]
+"I want people to keep coming," she says. "I want someone to book the terrace for a party. I want Tomás to get a client. I want—" She stops. Shakes her head. "I want it to be September 2025 again."
+
+[NARRATOR]
+September 2025. The fifty-member party. The cava. The guitar. Six months ago and already it feels like a different geological era.
+
+[JORIS]
+"How many by Christmas? Your honest number."
+
+[ANNA]
+"Fifteen. Maybe twenty if we're lucky."
+
+[NARRATOR]
+I nod. I'd have said the same. Maybe she's even being optimistic.
+
+[ANNA]
+"Go home, Joris. Go sit on your boat. It's a beautiful evening."
+
+[JORIS]
+"It is."
+
+[ANNA]
+"Must be nice. Having a home that floats. If everything goes to shit, you can just... sail away."
+
+[NARRATOR]
+She says it lightly, a joke, almost. But I hear the weight in it. The envy of mobility. The awareness that some of us have escape routes and some of us have leases and dependents and communities that need us.
+
+[JORIS]
+"I haven't sailed in weeks."
+
+[ANNA]
+"Then what's the point of a boat?"
+
+[NARRATOR]
+I don't have a good answer. Lars said something similar last week: *A boat that doesn't sail is just an expensive apartment.* Everyone's telling me the same thing from different angles, and I keep not hearing it.
 
 ---
 
-[NARRATOR] The walk home. The usual route: Pallars to the Rambla del Poblenou, past the old cemetery, down to the waterfront, along the Passeig Marítim to the marina. Twenty minutes if I walk with purpose. Thirty if I don't.
+[NARRATOR]
+The walk home. Port Olímpic is twenty minutes from The Dock if I take the waterfront, which I always do. Past the skateboard park, past the public art installations that nobody looks at, past the beach where tourists are still sunbathing at six o'clock because this is Barcelona and the Mediterranean holds the light until nine in June.
 
-[NARRATOR] Tonight I don't.
+The lottery ticket seller is at his usual spot on the corner of Passeig Marítim.
 
-[NARRATOR] The evening is warm, that specific Barcelona June warmth that wraps around you like something alive. The beach is still busy—tourists, locals, the ragged end of a volleyball game, someone's Bluetooth speaker playing reggaeton at a volume that constitutes either a party or an assault.
+[NARRATOR]
+"Bon dia," he says, same as always.
 
-[NARRATOR] I pass the W Hotel, that sail-shaped thing that dominates the waterfront like a monument to a Dubai that Barcelona pretended it didn't want to become. The bars along the port are filling up for the evening, all of them serving the same patatas bravas and sangria to the same tourists making the same memories.
+[JORIS]
+"Bon dia."
 
-[NARRATOR] My phone buzzes. The Berlin client, asking if I can take on their mobile app as well. More money. More pretending. More seconds disguised as hours.
+[NARRATOR]
+He doesn't know about AI. Or maybe he does and doesn't care. His economy is a folding table and a strip of lottery tickets and the daily optimism of people willing to pay two euros for a statistical impossibility. It's a human economy—eye contact, small talk, the ritual of purchase. No AI is coming for his job. Not because it can't sell lottery tickets, but because nobody would bother automating something this small, this marginal, this human.
 
-[NARRATOR] I type "Let me check my availability" which means "yes, obviously, my availability is infinite because my work takes no time."
+I wonder how many of us will end up in human economies. Selling things to each other that don't need to exist but that we buy anyway because the transaction itself—the *bon dia*, the handed-over coins, the moment of eye contact—is the product.
 
-[NARRATOR] The marina is quiet when I arrive. The boats bob gently in the failing light, their rigging clanking in a rhythm that's almost music if you've been listening long enough. Paco's light is on in the harbor office—late for him, probably paperwork, the one part of marina management that still resists digitization.
+The marina is quiet. Early evening, golden hour. The halyards clink against the masts in a light onshore breeze—the Mediterranean's way of exhaling after a hot day. I step aboard *Zephyr*, check the lines, open a beer from the cockpit cooler. Estrella Damm, cold enough. The city glows behind me—the tower blocks of Vila Olímpica, the crane arms of the port, the distant bump of Tibidabo with its amusement park lights just coming on.
 
-[NARRATOR] I climb aboard Zephyr and stand in the cockpit for a minute, looking back at the city. Barcelona at dusk, the cranes of the port silhouetted against the sky, Montjuïc with its castle and its dead, the Sagrada Família pricking the horizon like something trying to escape.
+I open my laptop. Three new emails. One from the Berlin client—routine. One from a recruiter: *"We're helping companies optimize their engineering teams with AI-augmented workflows. Your profile suggests you'd be a perfect fit to help organizations transition."* They want me to help other companies do what's being done to us. The ouroboros of tech consulting: the displaced helping displace others.
 
-[NARRATOR] Somewhere in that city, Tomás is going home to an apartment he pays for with savings that are running out. Somewhere, Ravi is not going anywhere, or going everywhere, and nobody at The Dock will know which until the silence gets too long. Somewhere, Anna is writing a proposal for meeting rooms that might keep the lights on for another six months.
+The third email is from David. Subject line: "re: quick question." He sent the original three weeks ago. I still haven't opened it. The preview text shows: "Hey man, I know you're busy but—"
 
-[NARRATOR] And me? I'm standing on a boat I own outright, in a marina I can afford, with clients who pay me €800 a day for minutes of actual work. I'm fine. I'm better than fine. I'm winning a game that's destroying everyone I know.
+I close the laptop.
 
-[NARRATOR:quiet] The guilt is a live thing, something with weight and temperature. I carry it onto the boat every evening and set it down in the cabin and it's still there in the morning, patient as a cat.
+The beer is cold. The sunset is doing its thing over Montjuïc, painting the sky in layers—peach, then coral, then a deep violet that makes the cranes look like calligraphy against the light. A beautiful evening, Anna said. She was right. It's always a beautiful evening in Barcelona. That's part of the problem. The beauty makes it easy to sit in the cockpit and watch the colors change and not think about Tomás's blazer or Anna's numbers or David's email or the forty-two seconds it took to approve code that used to take days.
 
-[NARRATOR] I open my laptop. David's email is still there, unanswered. But there's a new one now, from a name I recognize—a recruiter I worked with years ago, back when recruiting was a human profession.
+I take out my notebook—the small Moleskine I keep in the nav station. I write today's number in the margin, below yesterday's, below last week's:
 
-[NARRATOR] Subject line: "Checking in—new opportunities."
+*38 → 35 → 33 → 31*
 
-[NARRATOR] I open it. It's AI-generated. Obviously. The phrasing is too smooth, the personalization too precise, the sign-off too warm for someone I haven't spoken to in three years. The recruiter probably didn't write it, didn't read it, might not even know it was sent. The AI scanned my profile, identified me as a viable candidate, and composed a pitch tailored to my specific history and interests.
+The sequence is clear. The trend is obvious. The notebook is filling up with evidence of a contraction I can describe precisely but do nothing about.
 
-[NARRATOR] The job it's pitching: "AI Integration Specialist." The role: help companies replace their engineering teams with AI pipelines.
+Thirty-one people in a space built for sixty. Twenty-six paying members against a break-even of forty. A creative director learning Cursor tutorials in a blazer. A twenty-three-year-old who doesn't remember a world before AI. A community manager rehearsing bad news for owners who will want solutions she doesn't have. An AI-recruiter email asking me to join the machine that's eating us.
 
-[NARRATOR:bitter] Apt.
+And me. Sitting on a boat I don't sail, drinking beer I didn't earn—not really, not at the rate I'm billing for the minutes I'm actually working—watching the most beautiful sunset in Europe and counting heads.
 
-[NARRATOR] I close the laptop. Crack a beer. Watch the last of the light drain from the sky.
+Thirty-one.
 
-[NARRATOR] Thirty-one people at The Dock today. A year ago it would have been fifty. A year from now—
-
-[NARRATOR] I don't finish the thought. The beer is cold. The boat is solid beneath me. The rigging clanks its almost-music.
-
-[NARRATOR:somber] Somewhere in Tokyo, Yuki is probably already awake, building something I don't understand for a world that hasn't arrived yet. Somewhere in Gandía or Hamburg or Ghent or wherever people go when coworking spaces can't hold them anymore, the ones who left are figuring out what comes next.
-
-[NARRATOR] And The Dock opens again tomorrow at 8:30. Anna will flip the lights, take her breath, and wait to see who shows up.
-
-[NARRATOR] Fewer, every time. But she'll be there.
-
----
+Not for long, though.
