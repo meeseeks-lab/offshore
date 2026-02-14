@@ -113,7 +113,8 @@ Too slow. EU attempts regulation in 2028-2029, but:
 - **Age:** Late 20s
 - **Works at:** The coworking space
 - **Role:** Holds the community together. Knows everyone's name.
-- **Arc:** Watches her job become impossible as the space empties
+- **Behavior:** Takes a breath before opening The Dock each morning. Closes early on Fridays when count drops below 10. Brings coffee to people who look like they need it. Cleans when she doesn't know what else to do.
+**Arc:** Watches her job become impossible as the space empties
 
 ---
 
@@ -210,6 +211,10 @@ Too slow. EU attempts regulation in 2028-2029, but:
 - **Function:** Recurring motif. Same route, different world each year.
 
 ### Barcelona Neighborhoods
+
+**Palo Alto Complex (Poblenou)**
+- Old factory complex, cultural/creative space
+- Wall near it becomes site of anti-tech graffiti: *TECH = DESAHUCIO*
 
 **Barceloneta**
 - Old fisherman's quarter

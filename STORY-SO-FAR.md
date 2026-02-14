@@ -1,7 +1,7 @@
 # OFFSHORE — Story So Far
 
 > **Purpose:** Running summary for continuity. Use this INSTEAD of re-reading all chapters.
-> **Last updated:** 2026-02-14 | **Chapters covered:** 1–5
+> **Last updated:** 2026-02-14 | **Chapters covered:** 1–6
 
 ---
 
@@ -19,6 +19,9 @@ Deep portrait of The Dock as a living organism — the coworking space as econom
 ### Chapter 5: An Email From David (Mid-July 2026)
 Twenty-three days after David's email arrived, Joris finally replies. The email — subject "Quick question" — revealed David's layoff from Systex after twelve years: backend team of 8 cut to 2 plus AI orchestration layer. David calls eleven minutes after Joris's reply. The phone call is the chapter's emotional core. David tries to perform normalcy, fails. Key revelations: he was "principal engineer," maintained Belgium's municipal payment processing pipeline; the AI resolved in 12 seconds what took him an hour; he's sent 42 applications, got 2 AI-written rejections and 1 screen for a "human oversight" role at €55K. His severance runs out in September. His voice catches when he describes his last day — handing in his badge, walking through a lobby of people who didn't look up. He counted his career: 4,847 pull requests over 12 years. After hanging up, Joris sits alone in the cockpit and confronts the obvious corollary: if David can be cut, anyone can. For the first time, he does the math on his own savings — 8 months at current burn, 14 if he cuts everything. The Dock count: 17. The chapter ends in the V-berth, a loose halyard tapping like an unanswered question.
 
+### Chapter 6: The Blog Post No One Reads (Late July 2026)
+Joris can't sleep. David's phone call echoes — the catch in his voice, the 4,847 pull requests. At 3 AM in the V-berth, he starts writing a blog post about AI displacement. He agonizes over it for days: the title (eleven attempts, settles on "The Ladder Is Gone"), the tone (too hysterical? too academic?), what to include (David anonymized as "Thomas," his own 42-second PR reviews, the structural argument about the displacement cascade). He writes at The Dock while pretending to work on the Berlin client. Publishes on Medium at 2:47 PM on a Tuesday. The dopamine lasts eleven seconds; the terror follows immediately. Then: silence. Six views by four o'clock. Twenty-three overnight. **Key interactions:** Paco gives practical advice about fenders (the enviable simplicity of physical problems). Tomás reads it (Anna sent it to him) and says "You described my life and called it a case study" — the ladder metaphor resonates because he's holding a rung that isn't attached to anything. One commenter delivers the Luddite template response, missing every specific argument. Anna reads it last; her response is the most devastating — it scared her not because of the AI content but because "you said the thing that needed to be said and the world just absorbed it." By end of week: 41 views. The algorithm buries it under "7 ChatGPT Prompts That 10x'd My Productivity" (94,000 views). New graffiti near Palo Alto: *TECH = DESAHUCIO* — two words seen by more people than his 3,000-word essay. **Head count:** 16 (start of chapter), 14, 8 (Friday close). Anna now closes early on Fridays when count drops below 10. **Emotional state:** The Cassandra realization — being right and being heard are completely different things. Knowledge isn't the scarce resource; attention is. Ends on the eve of summer, "the calm before."
+
 ### Chapter 4: The Ones Who Leave Early (Late June – Early July 2026)
 Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the ones who leave early." Three waves of departure catalogued: solo freelancers first, small agencies second, remote employees third. **Lena leaves**—no goodbye, discovered by absence on a Tuesday. Her last message: a link to an AI design-systems tool with "This is what killed us." Joris starts approving PRs without reading them. **Tomás scene:** shows Joris his AI-curated portfolio—genuinely good curation, but invisible to clients. Response has been silence. Joris says "give it time," hates himself for it. **Marina contrast:** Paco grumbles about loose lines; Lars tells Joris "a boat that doesn't sail is just an expensive apartment." **Climactic scene:** Anna and Joris alone on the terrace, Friday evening, 18 people that day. The space may close by end of summer. Anna describes the changing *sound*—less typing, more prompting, longer silences. They toast: "To the ones who leave early." Joris's notebook tally: 34 → 18 in nine weeks. David's email: still unanswered, three weeks now. He batch-approves 11 PRs without looking. Ends on: "Eighteen. Not much room, though."
 
@@ -28,8 +31,8 @@ Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the on
 
 | Character | Status | Key Details |
 |-----------|--------|-------------|
-| **Joris** | Active, narrating | Belgian, 35, boat *Zephyr*, ~€800/day freelance, guilt increasing, David's email answered (Ch5), now calculating own runway (8-14 months) |
-| **Anna** | Active, central | Community manager, 29, from near Valencia. Space may close. Increasingly vulnerable beneath warmth |
+| **Joris** | Active, narrating | Belgian, 35, boat *Zephyr*, ~€800/day freelance, guilt increasing, David's email answered (Ch5), runway 8-14 months, published blog post on Medium ("The Ladder Is Gone") — 41 views, Cassandra realization |
+| **Anna** | Active, central | Community manager, 29, from near Valencia. Space may close. Increasingly vulnerable beneath warmth. Now closing Fridays early when count <10. Read Joris's blog post, sent it to Tomás and others. |
 | **Tomás** | Active, declining | 53, ex-ad creative (D&AD winner), blazer daily, YouTube tutorials, portfolio getting no response |
 | **Yuki** | Present but opaque | Japanese, 23-24, token-gated content, coming later/leaving earlier |
 | **David** | Active (Ch5) | Old friend from KU Leuven, laid off from Systex (Mechelen), wife Sofie, kids Lukas (5) & Mila (~2), 4,847 PRs in 12 years, severance ends Sept, seeking work |
@@ -74,12 +77,13 @@ Ravi confirmed gone. His desk absorbed in days. Joris names the pattern: "the on
 - **June 2026** — Chapter 3. The Dock as ecosystem. Lena still present. Head count ~31.
 - **Late June–Early July 2026** — Chapter 4. Lena leaves. Count drops to 18. Anna reveals the space may close.
 - **Mid-July 2026** — Chapter 5. David's email finally answered. The phone call. First personal impact of AI displacement.
-- **Next:** Late July–August 2026. Summer peak. Elena introduction? The blog post?
+- **Late July 2026** — Chapter 6. Joris writes and publishes a blog post about AI displacement. 41 views. The Cassandra chapter.
+- **Next:** August 2026. Summer in the marina. Elena introduction?
 
 ---
 
-## Last Chapter Ending (Ch4)
+## Last Chapter Ending (Ch6)
 
-Joris is in the V-berth. He's just batch-approved 11 PRs without reading them, hasn't answered David's email in three weeks. His notebook tally runs down the margins: 34 → 18 in nine weeks. The party across the marina is winding down. Tomorrow Anna opens The Dock at 8:30, takes her breath, waits. Joris will be at Bar Ramón, watching through the window. Final line: *"Not much room, though."* — referring to both the notebook margins and everything else.
+Joris sits in the cockpit at dusk, one beer, laptop closed. His blog post has 41 views. The sunset over Montjuïc doesn't need an algorithm. Summer is arriving — the heat that empties Barcelona, the reprieve where urgency dissolves. A halyard taps on someone else's mast. He knows what's making that sound. He wrote 3,000 words about it. Forty-one people read them. The sun went down anyway. Final line: *"Summer. The calm before."*
 
-**Emotional state entering Ch6:** The observer stance has cracked. David's call forced direct engagement with the crisis — no more watching from a distance. Joris has done the survival math for the first time. Guilt has shifted from inaction (not replying) to complicity (still billing €800/day for 42-second reviews while David can't find work). The seed of fear is planted but unacknowledged. He promised David he'd look for leads — a commitment he may not be able to fulfill. The Dock at 17. He still hasn't sailed.
+**Emotional state entering Ch7:** Joris has crossed from observer to Cassandra. He wrote the warning, published it, and watched it disappear. The loneliness has shifted from passive (watching others leave) to active (speaking and not being heard). He knows the distinction between being right and being heard. Anna's question lingers: "What do you do when they don't listen?" No answer yet. The Dock is at 8 on Fridays. Summer offers a reprieve — the heat dissolves urgency, the city empties, the numbers stop because nobody's counting. But the reprieve is temporary. He still hasn't sailed. He still hasn't found David any leads.
