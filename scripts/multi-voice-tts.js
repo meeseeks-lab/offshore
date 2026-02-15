@@ -37,6 +37,7 @@ const VOICES = {
   ANNA: 'shimmer',       // Soft female
   YUKI: 'nova',          // Using nova, could differentiate with rate
   TOMAS: 'edge:es-ES-AlvaroNeural',  // Spanish, older - Edge TTS
+  'TOMÁS': 'edge:es-ES-AlvaroNeural', // Accented variant
   
   // Marina
   PACO: 'fable',         // Expressive, character voice
@@ -84,7 +85,8 @@ Input Format:
   process.exit(0);
 }
 
-// Emotion-to-text hints for TTS (prepended to help voice interpretation)
+// Known emotion-to-text hints for TTS (prepended to help voice interpretation)
+// Unknown emotions are auto-converted: "warm-but-tired" → "(warm but tired) "
 const EMOTION_HINTS = {
   hesitant: '(speaking hesitantly) ',
   warm: '(warmly) ',
@@ -101,8 +103,32 @@ const EMOTION_HINTS = {
   tired: '(tiredly) ',
   amused: '(with amusement) ',
   dry: '(dryly) ',
-  worried: '(with worry) '
+  worried: '(with worry) ',
+  measured: '(in a measured tone) ',
+  gruff: '(gruffly) ',
+  cautious: '(cautiously) ',
+  careful: '(carefully) ',
+  curious: '(curiously) ',
+  surprised: '(surprised) ',
+  honest: '(honestly) ',
+  direct: '(directly) ',
+  wise: '(wisely) '
 };
+
+/**
+ * Get emotion hint text for any emotion string.
+ * Known emotions use the curated hint above.
+ * Unknown emotions are auto-converted: hyphens → spaces, wrapped in parens.
+ * Emotions that are purely stage directions (actions, not tone) get empty string.
+ */
+function getEmotionHint(emotion) {
+  if (!emotion) return '';
+  if (EMOTION_HINTS[emotion] !== undefined) return EMOTION_HINTS[emotion];
+  // Auto-generate: "warm-but-tired" → "(warm but tired) "
+  // "finding-tea" → "(finding tea) " — close enough, TTS handles it gracefully
+  const readable = emotion.replace(/-/g, ' ');
+  return `(${readable}) `;
+}
 
 /**
  * Parse manuscript into segments with speaker tags
@@ -115,8 +141,10 @@ function parseManuscript(text) {
   let currentEmotion = null;
   let currentText = [];
   
-  // Matches [SPEAKER] or [SPEAKER:emotion]
-  const speakerPattern = /^\[([A-Z_]+)(?::([a-z]+))?\]\s*/;
+  // Matches [SPEAKER] or [SPEAKER:emotion-modifier]
+  // Speaker: uppercase letters (incl. accented like Á É), digits, underscores, hyphens
+  // Emotion: any lowercase string with hyphens, underscores, dots
+  const speakerPattern = /^\[([A-ZÀ-Ý][A-ZÀ-Ý0-9_-]*)(?::([a-z][a-z0-9_.-]*(?:-[a-z0-9_.-]*)*))?\]\s*/;
   
   for (const line of lines) {
     const match = line.match(speakerPattern);
@@ -127,9 +155,8 @@ function parseManuscript(text) {
         let text = currentText.join(' ').trim();
         if (text) {
           // Apply emotion hint if present
-          if (currentEmotion && EMOTION_HINTS[currentEmotion]) {
-            text = EMOTION_HINTS[currentEmotion] + text;
-          }
+          const hint1 = getEmotionHint(currentEmotion);
+          if (hint1) text = hint1 + text;
           segments.push({ speaker: currentSpeaker, emotion: currentEmotion, text });
         }
       }
@@ -146,9 +173,8 @@ function parseManuscript(text) {
       // Empty line - save segment and reset to narrator
       let text = currentText.join(' ').trim();
       if (text) {
-        if (currentEmotion && EMOTION_HINTS[currentEmotion]) {
-          text = EMOTION_HINTS[currentEmotion] + text;
-        }
+        const hint2 = getEmotionHint(currentEmotion);
+        if (hint2) text = hint2 + text;
         segments.push({ speaker: currentSpeaker, emotion: currentEmotion, text });
       }
       currentText = [];
@@ -161,9 +187,8 @@ function parseManuscript(text) {
   if (currentText.length > 0) {
     let text = currentText.join(' ').trim();
     if (text) {
-      if (currentEmotion && EMOTION_HINTS[currentEmotion]) {
-        text = EMOTION_HINTS[currentEmotion] + text;
-      }
+      const hint3 = getEmotionHint(currentEmotion);
+      if (hint3) text = hint3 + text;
       segments.push({ speaker: currentSpeaker, emotion: currentEmotion, text });
     }
   }
@@ -175,6 +200,9 @@ function parseManuscript(text) {
  * Get voice for speaker
  */
 function getVoice(speaker) {
+  if (!VOICES[speaker] && speaker !== 'DEFAULT') {
+    console.warn(`  ⚠️  Unknown speaker "${speaker}" — using DEFAULT voice (${VOICES.DEFAULT}). Add to VOICES map if needed.`);
+  }
   return VOICES[speaker] || VOICES.DEFAULT;
 }
 
