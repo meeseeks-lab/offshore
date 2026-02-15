@@ -404,25 +404,76 @@ async function main() {
     process.exit(1);
   }
   
-  // Create temp directory for segments
-  const tempDir = `/tmp/offshore-tts-${Date.now()}`;
-  fs.mkdirSync(tempDir, { recursive: true });
-  console.log(`📁 Temp directory: ${tempDir}`);
+  // Persistent segment directory: audio/segments/<chapter-name>/
+  const chapterName = path.basename(inputFile, '.md');
+  const segmentDir = path.join(path.dirname(path.resolve(outputFile)), 'segments', chapterName);
+  fs.mkdirSync(segmentDir, { recursive: true });
   
-  // Generate audio for each segment
+  // Build manifest: tracks what was generated with what settings
+  const manifestPath = path.join(segmentDir, 'manifest.json');
+  let oldManifest = {};
+  if (fs.existsSync(manifestPath)) {
+    try { oldManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')); } catch {}
+  }
+  
+  const crypto = require('crypto');
+  function segmentHash(seg) {
+    return crypto.createHash('md5').update(JSON.stringify({
+      speaker: seg.speaker,
+      emotion: seg.emotion,
+      text: seg.text,
+      voice: getVoice(seg.speaker)
+    })).digest('hex').slice(0, 12);
+  }
+  
+  console.log(`📁 Segment directory: ${segmentDir}`);
+  
+  // Generate audio for each segment (skip unchanged)
   console.log('\n🎙️  Generating audio...\n');
   const segmentPaths = [];
+  let skipped = 0;
+  let generated = 0;
+  const newManifest = {};
   
   for (let i = 0; i < segments.length; i++) {
     const seg = segments[i];
     const voice = getVoice(seg.speaker);
+    const hash = segmentHash(seg);
+    const segFilename = `${String(i).padStart(4, '0')}_${seg.speaker}_${hash}.mp3`;
+    const segPath = path.join(segmentDir, segFilename);
     const preview = seg.text.length > 40 ? seg.text.slice(0, 40) + '...' : seg.text;
+    
+    // Check if this exact segment already exists
+    const oldEntry = oldManifest[String(i)];
+    if (oldEntry && oldEntry.hash === hash && fs.existsSync(path.join(segmentDir, oldEntry.filename))) {
+      // Reuse existing segment
+      segmentPaths.push(path.join(segmentDir, oldEntry.filename));
+      newManifest[String(i)] = oldEntry;
+      skipped++;
+      console.log(`  [${i + 1}/${segments.length}] ${seg.speaker} (${voice}): "${preview}" ⏭️  cached`);
+      continue;
+    }
     
     process.stdout.write(`  [${i + 1}/${segments.length}] ${seg.speaker} (${voice}): "${preview}"`);
     
     try {
-      const outputPath = await generateSegmentAudio(seg, i, tempDir);
-      segmentPaths.push(outputPath);
+      const outputSegPath = await generateSegmentAudio(seg, i, segmentDir);
+      // Rename to our named format
+      if (outputSegPath !== segPath) {
+        fs.renameSync(outputSegPath, segPath);
+      }
+      segmentPaths.push(segPath);
+      newManifest[String(i)] = {
+        filename: segFilename,
+        hash,
+        speaker: seg.speaker,
+        emotion: seg.emotion,
+        voice,
+        textPreview: seg.text.slice(0, 80)
+      };
+      // Save manifest after each segment (crash-safe)
+      fs.writeFileSync(manifestPath, JSON.stringify(newManifest, null, 2));
+      generated++;
       console.log(' ✓');
       
       // Rate limit: pause between OpenAI requests (skip for Edge TTS)
@@ -435,17 +486,24 @@ async function main() {
     }
   }
   
+  // Clean up orphaned segment files (from previous runs with different segment count)
+  const currentFiles = new Set(segmentPaths.map(p => path.basename(p)));
+  for (const file of fs.readdirSync(segmentDir)) {
+    if (file === 'manifest.json') continue;
+    if (!currentFiles.has(file)) {
+      fs.unlinkSync(path.join(segmentDir, file));
+    }
+  }
+  
+  // Save manifest
+  fs.writeFileSync(manifestPath, JSON.stringify(newManifest, null, 2));
+  
+  console.log(`\n📊 Segments: ${generated} generated, ${skipped} cached (${segmentPaths.length} total)`);
+  
   // Concatenate
-  console.log('\n🔗 Concatenating segments...');
+  console.log('🔗 Concatenating segments...');
   const outputPath = path.resolve(outputFile);
   concatenateAudio(segmentPaths, outputPath);
-  
-  // Cleanup
-  console.log('🧹 Cleaning up temp files...');
-  for (const p of segmentPaths) {
-    fs.unlinkSync(p);
-  }
-  fs.rmdirSync(tempDir);
   
   // Done
   const stats = fs.statSync(outputPath);
