@@ -1,0 +1,782 @@
+{
+  "0": {
+    "filename": "0000_NARRATOR_79fa185885ff.mp3",
+    "hash": "79fa185885ff",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "1": {
+    "filename": "0001_NARRATOR_a64629983fbb.mp3",
+    "hash": "a64629983fbb",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "2": {
+    "filename": "0002_NARRATOR_dfaf76b89bc0.mp3",
+    "hash": "dfaf76b89bc0",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "3": {
+    "filename": "0003_NARRATOR_a299c9a98d34.mp3",
+    "hash": "a299c9a98d34",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "4": {
+    "filename": "0004_NARRATOR_035c6a9ebed6.mp3",
+    "hash": "035c6a9ebed6",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "5": {
+    "filename": "0005_NARRATOR_54a85a51e387.mp3",
+    "hash": "54a85a51e387",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "6": {
+    "filename": "0006_NARRATOR_764634368863.mp3",
+    "hash": "764634368863",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "7": {
+    "filename": "0007_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "8": {
+    "filename": "0008_NARRATOR_4bdc332e2386.mp3",
+    "hash": "4bdc332e2386",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "9": {
+    "filename": "0009_NARRATOR_65b4034ff896.mp3",
+    "hash": "65b4034ff896",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "10": {
+    "filename": "0010_NARRATOR_b55b075fab94.mp3",
+    "hash": "b55b075fab94",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "11": {
+    "filename": "0011_NARRATOR_3a77dd4dbf5f.mp3",
+    "hash": "3a77dd4dbf5f",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "12": {
+    "filename": "0012_NARRATOR_dd78c17f22c4.mp3",
+    "hash": "dd78c17f22c4",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "13": {
+    "filename": "0013_NARRATOR_adc9b2a1a11b.mp3",
+    "hash": "adc9b2a1a11b",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "14": {
+    "filename": "0014_NARRATOR_3ee3c8b4cf80.mp3",
+    "hash": "3ee3c8b4cf80",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "15": {
+    "filename": "0015_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "16": {
+    "filename": "0016_NARRATOR_8bf3cfc02356.mp3",
+    "hash": "8bf3cfc02356",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "17": {
+    "filename": "0017_NARRATOR_36d110eb3f04.mp3",
+    "hash": "36d110eb3f04",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "18": {
+    "filename": "0018_NARRATOR_b64a60f84483.mp3",
+    "hash": "b64a60f84483",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "19": {
+    "filename": "0019_NARRATOR_de90ad55fd26.mp3",
+    "hash": "de90ad55fd26",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "20": {
+    "filename": "0020_NARRATOR_d5afe24f446a.mp3",
+    "hash": "d5afe24f446a",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "21": {
+    "filename": "0021_NARRATOR_a736c872d38e.mp3",
+    "hash": "a736c872d38e",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "22": {
+    "filename": "0022_NARRATOR_3b3e02c50c23.mp3",
+    "hash": "3b3e02c50c23",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "23": {
+    "filename": "0023_PACO_91b046b388e7.mp3",
+    "hash": "91b046b388e7",
+    "speaker": "PACO",
+    "voice": "recovered"
+  },
+  "24": {
+    "filename": "0024_JORIS_96b36b96befb.mp3",
+    "hash": "96b36b96befb",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "25": {
+    "filename": "0025_PACO_d546678c46e3.mp3",
+    "hash": "d546678c46e3",
+    "speaker": "PACO",
+    "voice": "recovered"
+  },
+  "26": {
+    "filename": "0026_NARRATOR_9ab52ca0101b.mp3",
+    "hash": "9ab52ca0101b",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "27": {
+    "filename": "0027_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "28": {
+    "filename": "0028_NARRATOR_a585390faa9a.mp3",
+    "hash": "a585390faa9a",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "29": {
+    "filename": "0029_NARRATOR_0abdbb48bdae.mp3",
+    "hash": "0abdbb48bdae",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "30": {
+    "filename": "0030_NARRATOR_e056cb95b773.mp3",
+    "hash": "e056cb95b773",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "31": {
+    "filename": "0031_NARRATOR_0b36ffcbb527.mp3",
+    "hash": "0b36ffcbb527",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "32": {
+    "filename": "0032_NARRATOR_6a24ebd02805.mp3",
+    "hash": "6a24ebd02805",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "33": {
+    "filename": "0033_NARRATOR_d4adf853745d.mp3",
+    "hash": "d4adf853745d",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "34": {
+    "filename": "0034_NARRATOR_9a04dab4eab2.mp3",
+    "hash": "9a04dab4eab2",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "35": {
+    "filename": "0035_NARRATOR_97404634d54c.mp3",
+    "hash": "97404634d54c",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "36": {
+    "filename": "0036_NARRATOR_32f37b8f9b99.mp3",
+    "hash": "32f37b8f9b99",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "37": {
+    "filename": "0037_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "38": {
+    "filename": "0038_NARRATOR_8ad8097bf320.mp3",
+    "hash": "8ad8097bf320",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "39": {
+    "filename": "0039_NARRATOR_a1e76c591c48.mp3",
+    "hash": "a1e76c591c48",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "40": {
+    "filename": "0040_NARRATOR_3f56b447f490.mp3",
+    "hash": "3f56b447f490",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "41": {
+    "filename": "0041_NARRATOR_742eea7d520a.mp3",
+    "hash": "742eea7d520a",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "42": {
+    "filename": "0042_NARRATOR_8c227de813dc.mp3",
+    "hash": "8c227de813dc",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "43": {
+    "filename": "0043_NARRATOR_c90238634a60.mp3",
+    "hash": "c90238634a60",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "44": {
+    "filename": "0044_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "45": {
+    "filename": "0045_NARRATOR_cbbcdd605c4c.mp3",
+    "hash": "cbbcdd605c4c",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "46": {
+    "filename": "0046_NARRATOR_63c2f3ab72f6.mp3",
+    "hash": "63c2f3ab72f6",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "47": {
+    "filename": "0047_NARRATOR_606f28d2d884.mp3",
+    "hash": "606f28d2d884",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "48": {
+    "filename": "0048_NARRATOR_0545fb4ef6f8.mp3",
+    "hash": "0545fb4ef6f8",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "49": {
+    "filename": "0049_ANNA_416ddaae20a4.mp3",
+    "hash": "416ddaae20a4",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "50": {
+    "filename": "0050_JORIS_e3c1bac4df38.mp3",
+    "hash": "e3c1bac4df38",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "51": {
+    "filename": "0051_ANNA_c8aa6cb74648.mp3",
+    "hash": "c8aa6cb74648",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "52": {
+    "filename": "0052_JORIS_e590d05571af.mp3",
+    "hash": "e590d05571af",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "53": {
+    "filename": "0053_NARRATOR_fe7d1ac9dad6.mp3",
+    "hash": "fe7d1ac9dad6",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "54": {
+    "filename": "0054_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "55": {
+    "filename": "0055_NARRATOR_af18d3779dac.mp3",
+    "hash": "af18d3779dac",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "56": {
+    "filename": "0056_NARRATOR_387a60f3d589.mp3",
+    "hash": "387a60f3d589",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "57": {
+    "filename": "0057_NARRATOR_ae07ac27c99d.mp3",
+    "hash": "ae07ac27c99d",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "58": {
+    "filename": "0058_NARRATOR_e825437e6c6f.mp3",
+    "hash": "e825437e6c6f",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "59": {
+    "filename": "0059_NARRATOR_d949532195e5.mp3",
+    "hash": "d949532195e5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "60": {
+    "filename": "0060_NARRATOR_599eb19a4d9e.mp3",
+    "hash": "599eb19a4d9e",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "61": {
+    "filename": "0061_NARRATOR_fde7a5136887.mp3",
+    "hash": "fde7a5136887",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "62": {
+    "filename": "0062_NARRATOR_1d0811584a93.mp3",
+    "hash": "1d0811584a93",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "63": {
+    "filename": "0063_NARRATOR_7ce369159111.mp3",
+    "hash": "7ce369159111",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "64": {
+    "filename": "0064_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "65": {
+    "filename": "0065_NARRATOR_b84e635ca472.mp3",
+    "hash": "b84e635ca472",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "66": {
+    "filename": "0066_NARRATOR_7d4728dc1290.mp3",
+    "hash": "7d4728dc1290",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "67": {
+    "filename": "0067_NARRATOR_dab2cfd8236a.mp3",
+    "hash": "dab2cfd8236a",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "68": {
+    "filename": "0068_NARRATOR_a2895b4e74a5.mp3",
+    "hash": "a2895b4e74a5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "69": {
+    "filename": "0069_NARRATOR_93c25e4eed08.mp3",
+    "hash": "93c25e4eed08",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "70": {
+    "filename": "0070_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "71": {
+    "filename": "0071_NARRATOR_b2dba6d1900b.mp3",
+    "hash": "b2dba6d1900b",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "72": {
+    "filename": "0072_TOMÁS_0cacba40e0b4.mp3",
+    "hash": "0cacba40e0b4",
+    "speaker": "TOMÁS",
+    "voice": "recovered"
+  },
+  "73": {
+    "filename": "0073_NARRATOR_12575a0bdf70.mp3",
+    "hash": "12575a0bdf70",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "74": {
+    "filename": "0074_JORIS_62a4e362bf0e.mp3",
+    "hash": "62a4e362bf0e",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "75": {
+    "filename": "0075_TOMÁS_cdbd89734ec0.mp3",
+    "hash": "cdbd89734ec0",
+    "speaker": "TOMÁS",
+    "voice": "recovered"
+  },
+  "76": {
+    "filename": "0076_NARRATOR_5a68f1bff3c8.mp3",
+    "hash": "5a68f1bff3c8",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "77": {
+    "filename": "0077_JORIS_9073cc42c103.mp3",
+    "hash": "9073cc42c103",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "78": {
+    "filename": "0078_TOMÁS_4fa017299ae4.mp3",
+    "hash": "4fa017299ae4",
+    "speaker": "TOMÁS",
+    "voice": "recovered"
+  },
+  "79": {
+    "filename": "0079_NARRATOR_2e69afb7350e.mp3",
+    "hash": "2e69afb7350e",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "80": {
+    "filename": "0080_TOMÁS_16d593fc0629.mp3",
+    "hash": "16d593fc0629",
+    "speaker": "TOMÁS",
+    "voice": "recovered"
+  },
+  "81": {
+    "filename": "0081_JORIS_7f510badd013.mp3",
+    "hash": "7f510badd013",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "82": {
+    "filename": "0082_NARRATOR_1a74516367e1.mp3",
+    "hash": "1a74516367e1",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "83": {
+    "filename": "0083_NARRATOR_fba225f00f62.mp3",
+    "hash": "fba225f00f62",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "84": {
+    "filename": "0084_TOMÁS_9ccd1a78884f.mp3",
+    "hash": "9ccd1a78884f",
+    "speaker": "TOMÁS",
+    "voice": "recovered"
+  },
+  "85": {
+    "filename": "0085_JORIS_0f456b3bfc2a.mp3",
+    "hash": "0f456b3bfc2a",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "86": {
+    "filename": "0086_TOMÁS_6da916a28005.mp3",
+    "hash": "6da916a28005",
+    "speaker": "TOMÁS",
+    "voice": "recovered"
+  },
+  "87": {
+    "filename": "0087_NARRATOR_2ced49cee0e3.mp3",
+    "hash": "2ced49cee0e3",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "88": {
+    "filename": "0088_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "89": {
+    "filename": "0089_NARRATOR_0d3c821c24e5.mp3",
+    "hash": "0d3c821c24e5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "90": {
+    "filename": "0090_NARRATOR_3b24d11bf8ae.mp3",
+    "hash": "3b24d11bf8ae",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "91": {
+    "filename": "0091_NARRATOR_3e9e08d55df3.mp3",
+    "hash": "3e9e08d55df3",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "92": {
+    "filename": "0092_NARRATOR_4740735fc726.mp3",
+    "hash": "4740735fc726",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "93": {
+    "filename": "0093_NARRATOR_ca64269454e8.mp3",
+    "hash": "ca64269454e8",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "94": {
+    "filename": "0094_NARRATOR_594f42eb20ee.mp3",
+    "hash": "594f42eb20ee",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "95": {
+    "filename": "0095_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "96": {
+    "filename": "0096_NARRATOR_e9d12d3bec43.mp3",
+    "hash": "e9d12d3bec43",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "97": {
+    "filename": "0097_ANNA_0add870693ee.mp3",
+    "hash": "0add870693ee",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "98": {
+    "filename": "0098_JORIS_c331d8929bdf.mp3",
+    "hash": "c331d8929bdf",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "99": {
+    "filename": "0099_ANNA_4655e4a34507.mp3",
+    "hash": "4655e4a34507",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "100": {
+    "filename": "0100_JORIS_bc3faee355bb.mp3",
+    "hash": "bc3faee355bb",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "101": {
+    "filename": "0101_ANNA_099728ddcb79.mp3",
+    "hash": "099728ddcb79",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "102": {
+    "filename": "0102_NARRATOR_9493387a0439.mp3",
+    "hash": "9493387a0439",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "103": {
+    "filename": "0103_ANNA_ddf60d3261ee.mp3",
+    "hash": "ddf60d3261ee",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "104": {
+    "filename": "0104_JORIS_9f8ba6ca264f.mp3",
+    "hash": "9f8ba6ca264f",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "105": {
+    "filename": "0105_ANNA_ec5bc0283a39.mp3",
+    "hash": "ec5bc0283a39",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "106": {
+    "filename": "0106_NARRATOR_53d50085ee0c.mp3",
+    "hash": "53d50085ee0c",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "107": {
+    "filename": "0107_ANNA_e8c63c3d3b21.mp3",
+    "hash": "e8c63c3d3b21",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "108": {
+    "filename": "0108_JORIS_20805b4b40fa.mp3",
+    "hash": "20805b4b40fa",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "109": {
+    "filename": "0109_ANNA_c16fbd887150.mp3",
+    "hash": "c16fbd887150",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "110": {
+    "filename": "0110_NARRATOR_f308e9c1693d.mp3",
+    "hash": "f308e9c1693d",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "111": {
+    "filename": "0111_ANNA_8e092e1d8053.mp3",
+    "hash": "8e092e1d8053",
+    "speaker": "ANNA",
+    "voice": "recovered"
+  },
+  "112": {
+    "filename": "0112_JORIS_9851a2cff70f.mp3",
+    "hash": "9851a2cff70f",
+    "speaker": "JORIS",
+    "voice": "recovered"
+  },
+  "113": {
+    "filename": "0113_NARRATOR_1a27a18cf81e.mp3",
+    "hash": "1a27a18cf81e",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "114": {
+    "filename": "0114_NARRATOR_351b6c7b5083.mp3",
+    "hash": "351b6c7b5083",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "115": {
+    "filename": "0115_NARRATOR_9d5b258c6419.mp3",
+    "hash": "9d5b258c6419",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "116": {
+    "filename": "0116_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "117": {
+    "filename": "0117_NARRATOR_ea330fabbd02.mp3",
+    "hash": "ea330fabbd02",
+    "speaker": "NARRATOR",
+    "voice": "recovered"
+  },
+  "118": {
+    "filename": "0118_NARRATOR_be2ab6227396.mp3",
+    "hash": "be2ab6227396",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Forty-one views. I've stopped checking. Or rather, I've checked one final time, "
+  },
+  "119": {
+    "filename": "0119_NARRATOR_704e426c1513.mp3",
+    "hash": "704e426c1513",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Someone knew. I knew. David knew, too late. Tomás knows and can't do anything ab"
+  },
+  "120": {
+    "filename": "0120_NARRATOR_3564ebd2af5c.mp3",
+    "hash": "3564ebd2af5c",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The sun drops behind Montjuïc. The sky does the thing it does — orange, then pin"
+  },
+  "121": {
+    "filename": "0121_NARRATOR_96a3645a523d.mp3",
+    "hash": "96a3645a523d",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I drink the beer. The marina goes quiet. Summer is here — real summer, August su"
+  },
+  "122": {
+    "filename": "0122_NARRATOR_0412cb46fe22.mp3",
+    "hash": "0412cb46fe22",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Maybe that's a mercy. A few weeks where the numbers stop mattering, where the he"
+  },
+  "123": {
+    "filename": "0123_NARRATOR_246ed225af9d.mp3",
+    "hash": "246ed225af9d",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I close my eyes. The boat rocks. A halyard taps against a mast somewhere in the "
+  },
+  "124": {
+    "filename": "0124_NARRATOR_63e4880bdad8.mp3",
+    "hash": "63e4880bdad8",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I know what's making that sound. I wrote three thousand words about what's makin"
+  },
+  "125": {
+    "filename": "0125_NARRATOR_6d382f1f67b8.mp3",
+    "hash": "6d382f1f67b8",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Summer. The calm before."
+  },
+  "126": {
+    "filename": "0126_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  }
+}

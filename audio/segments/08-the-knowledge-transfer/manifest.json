@@ -1,0 +1,770 @@
+{
+  "0": {
+    "filename": "0000_NARRATOR_8d04171bb0eb.mp3",
+    "hash": "8d04171bb0eb",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "--- title: \"The Knowledge Transfer\" chapter: 8 part: 1 status: draft date: 2026-"
+  },
+  "1": {
+    "filename": "0001_NARRATOR_598cae70a921.mp3",
+    "hash": "598cae70a921",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "# Chapter 8: The Knowledge Transfer"
+  },
+  "2": {
+    "filename": "0002_NARRATOR_7f942d316fd9.mp3",
+    "hash": "7f942d316fd9",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The document is called HANDOFF.md and it's the most honest thing I've ever writt"
+  },
+  "3": {
+    "filename": "0003_NARRATOR_c9b61d9d046d.mp3",
+    "hash": "c9b61d9d046d",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Not the blog post — that was honest in the way journalism is honest, arranged an"
+  },
+  "4": {
+    "filename": "0004_NARRATOR_350654d37593.mp3",
+    "hash": "350654d37593",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Section 1: Architecture Overview. The Meridian Digital platform is a Next.js fro"
+  },
+  "5": {
+    "filename": "0005_NARRATOR_f3fde8a1d636.mp3",
+    "hash": "f3fde8a1d636",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "To a document. That an AI will read."
+  },
+  "6": {
+    "filename": "0006_NARRATOR_59918de2ae39.mp3",
+    "hash": "59918de2ae39",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I type: *The payment processing module (services/payments/) was refactored in Q3"
+  },
+  "7": {
+    "filename": "0007_NARRATOR_dae6005f8d28.mp3",
+    "hash": "dae6005f8d28",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I stop. The workaround is something I figured out at midnight on a Saturday when"
+  },
+  "8": {
+    "filename": "0008_NARRATOR_693fd4036ace.mp3",
+    "hash": "693fd4036ace",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "This is what severance looks like for people who aren't getting severance. No pa"
+  },
+  "9": {
+    "filename": "0009_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "10": {
+    "filename": "0010_NARRATOR_071ccf7e1efd.mp3",
+    "hash": "071ccf7e1efd",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The Dock is quiet. Five people today — Tomás, two remote workers I barely know, "
+  },
+  "11": {
+    "filename": "0011_NARRATOR_85ee1e2b49b1.mp3",
+    "hash": "85ee1e2b49b1",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Elena isn't here. She comes three or four days a week, inconsistent, which I've "
+  },
+  "12": {
+    "filename": "0012_NARRATOR_f141c6f7d36a.mp3",
+    "hash": "f141c6f7d36a",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I go back to the document. Section 3: Known Issues and Tribal Knowledge. This is"
+  },
+  "13": {
+    "filename": "0013_NARRATOR_9d60283e1bca.mp3",
+    "hash": "9d60283e1bca",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*The staging environment occasionally drops connections to the payment sandbox a"
+  },
+  "14": {
+    "filename": "0014_NARRATOR_794ac7d2704b.mp3",
+    "hash": "794ac7d2704b",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I'm writing a eulogy for my own expertise. Each paragraph is a piece of knowledg"
+  },
+  "15": {
+    "filename": "0015_NARRATOR_79ab1369708a.mp3",
+    "hash": "79ab1369708a",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I bill the hours. Four hours today, at the reduced rate — €480 instead of €800. "
+  },
+  "16": {
+    "filename": "0016_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "17": {
+    "filename": "0017_NARRATOR_54de591502a4.mp3",
+    "hash": "54de591502a4",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Lunch. Bar Ramón. The cortado is €1.50 and the bartender knows my face but not m"
+  },
+  "18": {
+    "filename": "0018_NARRATOR_9ef8ba6106ef.mp3",
+    "hash": "9ef8ba6106ef",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "October in Poblenou has a quality that June doesn't — a settledness, the city re"
+  },
+  "19": {
+    "filename": "0019_NARRATOR_c6e6bc71f666.mp3",
+    "hash": "c6e6bc71f666",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "My phone buzzes. Elena."
+  },
+  "20": {
+    "filename": "0020_NARRATOR_e3d0f504cea7.mp3",
+    "hash": "e3d0f504cea7",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*\"Vermut later? I found a place on Rambla del Poblenou that doesn't have Edison "
+  },
+  "21": {
+    "filename": "0021_NARRATOR_21c8f4992a34.mp3",
+    "hash": "21c8f4992a34",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I look at the message. The specificity of the anti-recommendation — not \"a nice "
+  },
+  "22": {
+    "filename": "0022_NARRATOR_cb6efbb34587.mp3",
+    "hash": "cb6efbb34587",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "She's an architect who stopped being an architect. She's from everywhere and now"
+  },
+  "23": {
+    "filename": "0023_NARRATOR_0dc9b8a7ad56.mp3",
+    "hash": "0dc9b8a7ad56",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I type: *\"What time?\"*"
+  },
+  "24": {
+    "filename": "0024_NARRATOR_42e2d1448ff3.mp3",
+    "hash": "42e2d1448ff3",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*\"Seven. I'll be the one without a MacBook.\"*"
+  },
+  "25": {
+    "filename": "0025_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "26": {
+    "filename": "0026_NARRATOR_03a15efc3f61.mp3",
+    "hash": "03a15efc3f61",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The afternoon is documentation. Section 5: Deployment Procedures and Rollback Pr"
+  },
+  "27": {
+    "filename": "0027_NARRATOR_24d239a2a661.mp3",
+    "hash": "24d239a2a661",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "At 3 PM, Stefan sends a message on Slack: *\"How's the handoff doc coming? The te"
+  },
+  "28": {
+    "filename": "0028_NARRATOR_e617de0675ed.mp3",
+    "hash": "e617de0675ed",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The team. The team is two junior developers and an AI orchestration layer. The \""
+  },
+  "29": {
+    "filename": "0029_JORIS_f81adf828e3c.mp3",
+    "hash": "f81adf828e3c",
+    "speaker": "JORIS",
+    "emotion": "professional",
+    "voice": "onyx",
+    "textPreview": "(professional) \"Coming along well. Should have the critical sections done by Fri"
+  },
+  "30": {
+    "filename": "0030_NARRATOR_97e46d171a7c.mp3",
+    "hash": "97e46d171a7c",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "A live walkthrough. As if someone will sit down with me and absorb two years of "
+  },
+  "31": {
+    "filename": "0031_NARRATOR_c1353b984a8b.mp3",
+    "hash": "c1353b984a8b",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*\"Perfect. Really appreciate your thoroughness on this, Joris.\"*"
+  },
+  "32": {
+    "filename": "0032_NARRATOR_2711fbb4b02c.mp3",
+    "hash": "2711fbb4b02c",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Thoroughness. The professional virtue that's indistinguishable from complicity. "
+  },
+  "33": {
+    "filename": "0033_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "34": {
+    "filename": "0034_NARRATOR_f5bb1b64708e.mp3",
+    "hash": "f5bb1b64708e",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "At 4:30 I close the laptop. Twenty-seven pages. Twelve thousand words. Two years"
+  },
+  "35": {
+    "filename": "0035_NARRATOR_718e3d5b4c6f.mp3",
+    "hash": "718e3d5b4c6f",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I think about leaving it unfinished. Just stopping — leaving gaps, omitting the "
+  },
+  "36": {
+    "filename": "0036_NARRATOR_66eff161520f.mp3",
+    "hash": "66eff161520f",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "But they won't. They'll discover it eventually — the AI will hit the bug, trace "
+  },
+  "37": {
+    "filename": "0037_NARRATOR_4c173d326108.mp3",
+    "hash": "4c173d326108",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I finish Section 5. Save. Push to the repo. Watch the commit message appear in t"
+  },
+  "38": {
+    "filename": "0038_NARRATOR_7058f660bfaf.mp3",
+    "hash": "7058f660bfaf",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I pack up. Anna waves from her desk. Tomás is already gone — he leaves early now"
+  },
+  "39": {
+    "filename": "0039_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "40": {
+    "filename": "0040_NARRATOR_be56eb8084d1.mp3",
+    "hash": "be56eb8084d1",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The bar is on a side street off Rambla del Poblenou, one of those places that's "
+  },
+  "41": {
+    "filename": "0041_NARRATOR_595719dff1f6.mp3",
+    "hash": "595719dff1f6",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Elena is at a corner table, sketchbook open, mechanical pencil in hand. She's dr"
+  },
+  "42": {
+    "filename": "0042_ELENA_959423414a96.mp3",
+    "hash": "959423414a96",
+    "speaker": "ELENA",
+    "emotion": "greeting",
+    "voice": "nova",
+    "textPreview": "(greeting) \"You look like someone who just wrote his own obituary.\""
+  },
+  "43": {
+    "filename": "0043_JORIS_dfa1cf47a7a8.mp3",
+    "hash": "dfa1cf47a7a8",
+    "speaker": "JORIS",
+    "emotion": "honest",
+    "voice": "onyx",
+    "textPreview": "(honestly) \"Close. Knowledge transfer document. Twenty-seven pages of everything"
+  },
+  "44": {
+    "filename": "0044_ELENA_b442827932ce.mp3",
+    "hash": "b442827932ce",
+    "speaker": "ELENA",
+    "emotion": "understanding",
+    "voice": "nova",
+    "textPreview": "(understanding) \"Ah. The handoff.\" She closes the sketchbook. \"I did mine in Jun"
+  },
+  "45": {
+    "filename": "0045_JORIS_7c2a703083c2.mp3",
+    "hash": "7c2a703083c2",
+    "speaker": "JORIS",
+    "emotion": "wry",
+    "voice": "onyx",
+    "textPreview": "(wry) \"Nobody?\""
+  },
+  "46": {
+    "filename": "0046_ELENA_444ada7553f6.mp3",
+    "hash": "444ada7553f6",
+    "speaker": "ELENA",
+    "emotion": "matter-of-fact",
+    "voice": "nova",
+    "textPreview": "(matter of fact) \"The AI ingested it in four minutes. I know because the system "
+  },
+  "47": {
+    "filename": "0047_NARRATOR_c96a49222a48.mp3",
+    "hash": "c96a49222a48",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The vermut arrives. I take a sip — bitter, herbal, the taste of Barcelona aftern"
+  },
+  "48": {
+    "filename": "0048_ELENA_599ee0034d35.mp3",
+    "hash": "599ee0034d35",
+    "speaker": "ELENA",
+    "emotion": "reflective",
+    "voice": "nova",
+    "textPreview": "(reflective) \"The worst part wasn't that they replaced me. The worst part was th"
+  },
+  "49": {
+    "filename": "0049_JORIS_089a51655056.mp3",
+    "hash": "089a51655056",
+    "speaker": "JORIS",
+    "emotion": "recognizing",
+    "voice": "onyx",
+    "textPreview": "(recognizing) \"Someone just thanked me for my thoroughness today.\""
+  },
+  "50": {
+    "filename": "0050_ELENA_fccac5e7e572.mp3",
+    "hash": "fccac5e7e572",
+    "speaker": "ELENA",
+    "emotion": "dry",
+    "voice": "nova",
+    "textPreview": "(dryly) \"Of course they did. It's the last compliment they give you. 'Thanks for"
+  },
+  "51": {
+    "filename": "0051_NARRATOR_97beb75372a8.mp3",
+    "hash": "97beb75372a8",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "She takes a sip. The old man at the counter orders another caña. The TV shows a "
+  },
+  "52": {
+    "filename": "0052_JORIS_1f726b57b29f.mp3",
+    "hash": "1f726b57b29f",
+    "speaker": "JORIS",
+    "emotion": "curious",
+    "voice": "onyx",
+    "textPreview": "(curiously) \"What are you doing now? At The Dock — what are you working on?\""
+  },
+  "53": {
+    "filename": "0053_ELENA_4f10c60a189b.mp3",
+    "hash": "4f10c60a189b",
+    "speaker": "ELENA",
+    "emotion": "shrugging",
+    "voice": "nova",
+    "textPreview": "(shrugging) \"Drawing. Thinking. Pretending that sitting at a desk with a laptop "
+  },
+  "54": {
+    "filename": "0054_JORIS_438f4794f6dc.mp3",
+    "hash": "438f4794f6dc",
+    "speaker": "JORIS",
+    "emotion": "intrigued",
+    "voice": "onyx",
+    "textPreview": "(intrigued) \"Fail how?\""
+  },
+  "55": {
+    "filename": "0055_ELENA_aeb0438d7242.mp3",
+    "hash": "aeb0438d7242",
+    "speaker": "ELENA",
+    "emotion": "animated",
+    "voice": "nova",
+    "textPreview": "(animated) \"Structurally. Not collapse — though that too — but the slow failures"
+  },
+  "56": {
+    "filename": "0056_JORIS_8a849d0b4aa0.mp3",
+    "hash": "8a849d0b4aa0",
+    "speaker": "JORIS",
+    "emotion": "connecting",
+    "voice": "onyx",
+    "textPreview": "(connecting) \"Like coworking spaces designed for thirty freelancers.\""
+  },
+  "57": {
+    "filename": "0057_ELENA_cad0b0d4e5a7.mp3",
+    "hash": "cad0b0d4e5a7",
+    "speaker": "ELENA",
+    "emotion": "pointed",
+    "voice": "nova",
+    "textPreview": "(pointed) \"Exactly like that. The Dock was designed for a world where independen"
+  },
+  "58": {
+    "filename": "0058_NARRATOR_5feeed048955.mp3",
+    "hash": "5feeed048955",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "She draws something on a napkin — quick lines, a floor plan. The Dock's layout, "
+  },
+  "59": {
+    "filename": "0059_ELENA_f2e3ce1a5cd2.mp3",
+    "hash": "f2e3ce1a5cd2",
+    "speaker": "ELENA",
+    "emotion": "thinking",
+    "voice": "nova",
+    "textPreview": "(thinking) \"I want to write about it. Or draw it. Document the spatial evidence "
+  },
+  "60": {
+    "filename": "0060_JORIS_d18c8ee8a911.mp3",
+    "hash": "d18c8ee8a911",
+    "speaker": "JORIS",
+    "emotion": "genuine",
+    "voice": "onyx",
+    "textPreview": "(genuine) \"That's a good idea.\""
+  },
+  "61": {
+    "filename": "0061_ELENA_7520d49535cc.mp3",
+    "hash": "7520d49535cc",
+    "speaker": "ELENA",
+    "emotion": "self-deprecating",
+    "voice": "nova",
+    "textPreview": "(self deprecating) \"It's a great idea that pays nothing and interests nobody. So"
+  },
+  "62": {
+    "filename": "0062_NARRATOR_e07618c4b5dd.mp3",
+    "hash": "e07618c4b5dd",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I laugh. Actually laugh — not the performative exhale that passes for humor in p"
+  },
+  "63": {
+    "filename": "0063_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "64": {
+    "filename": "0064_NARRATOR_0a5cfa3f8cf7.mp3",
+    "hash": "0a5cfa3f8cf7",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "We order a second vermut. Then a third. The bar fills and empties around us — lo"
+  },
+  "65": {
+    "filename": "0065_NARRATOR_e857c1b08062.mp3",
+    "hash": "e857c1b08062",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Elena tells me about Vienna. About growing up bilingual in a city that was simul"
+  },
+  "66": {
+    "filename": "0066_ELENA_f2ed41b7a22b.mp3",
+    "hash": "f2ed41b7a22b",
+    "speaker": "ELENA",
+    "emotion": "nostalgic",
+    "voice": "nova",
+    "textPreview": "(nostalgic) \"Berlin in 2018 was the best place in the world to be an architect. "
+  },
+  "67": {
+    "filename": "0067_JORIS_0073ca13e070.mp3",
+    "hash": "0073ca13e070",
+    "speaker": "JORIS",
+    "emotion": "knowing",
+    "voice": "onyx",
+    "textPreview": "(knowing) \"And then?\""
+  },
+  "68": {
+    "filename": "0068_ELENA_e663abb2ec69.mp3",
+    "hash": "e663abb2ec69",
+    "speaker": "ELENA",
+    "emotion": "precise",
+    "voice": "nova",
+    "textPreview": "(precise) \"And then efficiency won. It always wins. The parametric stuff got che"
+  },
+  "69": {
+    "filename": "0069_NARRATOR_fb87ac4a4bbc.mp3",
+    "hash": "fb87ac4a4bbc",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "She finishes her vermut. Sets the glass down with the careful precision of someo"
+  },
+  "70": {
+    "filename": "0070_ELENA_5d0106efe954.mp3",
+    "hash": "5d0106efe954",
+    "speaker": "ELENA",
+    "emotion": "quiet",
+    "voice": "nova",
+    "textPreview": "(quietly) \"I miss making things. Not the renderings, not the presentations, not "
+  },
+  "71": {
+    "filename": "0071_JORIS_b470dc6a1350.mp3",
+    "hash": "b470dc6a1350",
+    "speaker": "JORIS",
+    "emotion": "honest",
+    "voice": "onyx",
+    "textPreview": "(honestly) \"I don't think I miss the coding. I think I miss the problem-solving."
+  },
+  "72": {
+    "filename": "0072_ELENA_e15263d556e8.mp3",
+    "hash": "e15263d556e8",
+    "speaker": "ELENA",
+    "emotion": "looking-at-him",
+    "voice": "nova",
+    "textPreview": "(looking at him) \"What's the medium now?\""
+  },
+  "73": {
+    "filename": "0073_NARRATOR_678d30f36eb0.mp3",
+    "hash": "678d30f36eb0",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I don't have an answer. The question sits between us like the empty glasses, evi"
+  },
+  "74": {
+    "filename": "0074_JORIS_6abaa4a5d040.mp3",
+    "hash": "6abaa4a5d040",
+    "speaker": "JORIS",
+    "emotion": "deflecting",
+    "voice": "onyx",
+    "textPreview": "(deflecting) \"I live on a boat.\""
+  },
+  "75": {
+    "filename": "0075_ELENA_27f04adb943d.mp3",
+    "hash": "27f04adb943d",
+    "speaker": "ELENA",
+    "emotion": "amused",
+    "voice": "nova",
+    "textPreview": "(with amusement) \"I know. Anna told me. She said it like it explained something "
+  },
+  "76": {
+    "filename": "0076_JORIS_506c948d0f40.mp3",
+    "hash": "506c948d0f40",
+    "speaker": "JORIS",
+    "emotion": "curious",
+    "voice": "onyx",
+    "textPreview": "(curiously) \"What does it explain?\""
+  },
+  "77": {
+    "filename": "0077_ELENA_c43d1d7458df.mp3",
+    "hash": "c43d1d7458df",
+    "speaker": "ELENA",
+    "emotion": "considering",
+    "voice": "nova",
+    "textPreview": "(considering) \"That you planned for this. Not this specifically — not the AI thi"
+  },
+  "78": {
+    "filename": "0078_JORIS_db3f40fdda29.mp3",
+    "hash": "db3f40fdda29",
+    "speaker": "JORIS",
+    "emotion": "quiet",
+    "voice": "onyx",
+    "textPreview": "(quietly) \"I haven't left.\""
+  },
+  "79": {
+    "filename": "0079_ELENA_8145dbb5e677.mp3",
+    "hash": "8145dbb5e677",
+    "speaker": "ELENA",
+    "emotion": "soft",
+    "voice": "nova",
+    "textPreview": "(soft) \"Not yet.\""
+  },
+  "80": {
+    "filename": "0080_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "81": {
+    "filename": "0081_NARRATOR_e58126437efc.mp3",
+    "hash": "e58126437efc",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I walk her to the metro. This is a Barcelona courtesy — you walk someone to thei"
+  },
+  "82": {
+    "filename": "0082_ELENA_9601216ac7c2.mp3",
+    "hash": "9601216ac7c2",
+    "speaker": "ELENA",
+    "emotion": "stopping",
+    "voice": "nova",
+    "textPreview": "(stopping) \"The handoff document.\""
+  },
+  "83": {
+    "filename": "0083_JORIS_145062366923.mp3",
+    "hash": "145062366923",
+    "speaker": "JORIS",
+    "emotion": "turning",
+    "voice": "onyx",
+    "textPreview": "(turning) \"Yeah?\""
+  },
+  "84": {
+    "filename": "0084_ELENA_27353d2fb0af.mp3",
+    "hash": "27353d2fb0af",
+    "speaker": "ELENA",
+    "emotion": "serious",
+    "voice": "nova",
+    "textPreview": "(serious) \"Don't sabotage it. I thought about it too — leaving gaps, keeping sec"
+  },
+  "85": {
+    "filename": "0085_JORIS_25eb89ec0d93.mp3",
+    "hash": "25eb89ec0d93",
+    "speaker": "JORIS",
+    "emotion": "surprised",
+    "voice": "onyx",
+    "textPreview": "(surprised) \"How did you know I was thinking about that?\""
+  },
+  "86": {
+    "filename": "0086_ELENA_fb293abb9a83.mp3",
+    "hash": "fb293abb9a83",
+    "speaker": "ELENA",
+    "emotion": "small-smile",
+    "voice": "nova",
+    "textPreview": "(small smile) \"Because everyone thinks about it. It's the last negotiation you h"
+  },
+  "87": {
+    "filename": "0087_NARRATOR_7c973b086760.mp3",
+    "hash": "7c973b086760",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "She goes down the stairs. I watch her disappear into the tile and fluorescent li"
+  },
+  "88": {
+    "filename": "0088_NARRATOR_daecd7e1bb44.mp3",
+    "hash": "daecd7e1bb44",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I walk home along the waterfront. The marina is quiet — mid-week, mid-autumn, th"
+  },
+  "89": {
+    "filename": "0089_NARRATOR_e891811d4366.mp3",
+    "hash": "e891811d4366",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I climb aboard Zephyr. Open the laptop. Open HANDOFF.md. Twenty-seven pages of m"
+  },
+  "90": {
+    "filename": "0090_NARRATOR_a9e11a072ec6.mp3",
+    "hash": "a9e11a072ec6",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "But no human will read it. And that's the point — that's the whole point of the "
+  },
+  "91": {
+    "filename": "0091_NARRATOR_f23ddc00cac2.mp3",
+    "hash": "f23ddc00cac2",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I save the file. Close the laptop. Open a beer. The cheap kind."
+  },
+  "92": {
+    "filename": "0092_NARRATOR_716f52f4d9ba.mp3",
+    "hash": "716f52f4d9ba",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Above the marina, the sky is clear. No wind tonight. The boats are still, the wa"
+  },
+  "93": {
+    "filename": "0093_NARRATOR_936608152abc.mp3",
+    "hash": "936608152abc",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Elena's question echoes: *What's the medium now?*"
+  },
+  "94": {
+    "filename": "0094_NARRATOR_fdb9a47591ba.mp3",
+    "hash": "fdb9a47591ba",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I don't know. But for the first time in months, the not-knowing feels less like "
+  },
+  "95": {
+    "filename": "0095_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  }
+}

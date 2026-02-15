@@ -1,0 +1,922 @@
+{
+  "0": {
+    "filename": "0000_NARRATOR_861365656a56.mp3",
+    "hash": "861365656a56",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "--- title: \"An Email From David\" chapter: 5 part: 1 status: draft date: 2026-02-"
+  },
+  "1": {
+    "filename": "0001_NARRATOR_c6ccc3c3adf8.mp3",
+    "hash": "c6ccc3c3adf8",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "# Chapter 5: An Email From David"
+  },
+  "2": {
+    "filename": "0002_NARRATOR_0261f0b4b8fc.mp3",
+    "hash": "0261f0b4b8fc",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The email has been sitting in my inbox for twenty-three days. I know this becaus"
+  },
+  "3": {
+    "filename": "0003_NARRATOR_76dc3c04dff0.mp3",
+    "hash": "76dc3c04dff0",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Subject: \"Quick question.\""
+  },
+  "4": {
+    "filename": "0004_NARRATOR_569a54e90ada.mp3",
+    "hash": "569a54e90ada",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "It arrived on a Tuesday. They always arrive on a Tuesday—the layoff emails, the "
+  },
+  "5": {
+    "filename": "0005_NARRATOR_2052a0065141.mp3",
+    "hash": "2052a0065141",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Quick question. As if David has ever, in fifteen years of friendship, had a quic"
+  },
+  "6": {
+    "filename": "0006_NARRATOR_41eed3c04305.mp3",
+    "hash": "41eed3c04305",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I open the email for the fourth time. I've opened it before—twice in the first w"
+  },
+  "7": {
+    "filename": "0007_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "8": {
+    "filename": "0008_NARRATOR_32114d1bd1de.mp3",
+    "hash": "32114d1bd1de",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*Hey Joris,*"
+  },
+  "9": {
+    "filename": "0009_NARRATOR_f48becdb5a2d.mp3",
+    "hash": "f48becdb5a2d",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*Hope Barcelona is still treating you well. How's the boat? Did you ever fix tha"
+  },
+  "10": {
+    "filename": "0010_NARRATOR_d37d223c1feb.mp3",
+    "hash": "d37d223c1feb",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*So, bit of news. The team got restructured last month. Well—\"restructured\" is t"
+  },
+  "11": {
+    "filename": "0011_NARRATOR_b6720332dbe5.mp3",
+    "hash": "b6720332dbe5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*I'm fine. Honestly. It's been a few weeks and I'm starting to see it as an oppo"
+  },
+  "12": {
+    "filename": "0012_NARRATOR_b14358cd6e4e.mp3",
+    "hash": "b14358cd6e4e",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*Anyway—no big deal, just wanted to let you know. If you hear of anything, remot"
+  },
+  "13": {
+    "filename": "0013_NARRATOR_48acf6d772f0.mp3",
+    "hash": "48acf6d772f0",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*How's the coworking? Still counting heads?*"
+  },
+  "14": {
+    "filename": "0014_NARRATOR_f463f2041749.mp3",
+    "hash": "f463f2041749",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*David*"
+  },
+  "15": {
+    "filename": "0015_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "16": {
+    "filename": "0016_NARRATOR_a00881f6257a.mp3",
+    "hash": "a00881f6257a",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The email is 173 words long. I know because I counted. It contains exactly one h"
+  },
+  "17": {
+    "filename": "0017_NARRATOR_ae0688e07185.mp3",
+    "hash": "ae0688e07185",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I know David. I've known him since we were twenty, sitting next to each other in"
+  },
+  "18": {
+    "filename": "0018_NARRATOR_ba7b76e41068.mp3",
+    "hash": "ba7b76e41068",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "David at Systex. Twelve years. Senior backend engineer, then lead, then \"princip"
+  },
+  "19": {
+    "filename": "0019_NARRATOR_a20d09efe596.mp3",
+    "hash": "a20d09efe596",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "And now an AI orchestration layer and two people do what eight people used to do"
+  },
+  "20": {
+    "filename": "0020_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "21": {
+    "filename": "0021_NARRATOR_f3d4ae4f6fa5.mp3",
+    "hash": "f3d4ae4f6fa5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I reply on day twenty-three. A Thursday evening, the boat rocking gently in a su"
+  },
+  "22": {
+    "filename": "0022_NARRATOR_17256ecc1971.mp3",
+    "hash": "17256ecc1971",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "What I want to write: *David, I'm sorry. I'm sorry and I'm scared because if the"
+  },
+  "23": {
+    "filename": "0023_NARRATOR_8b257b94435a.mp3",
+    "hash": "8b257b94435a",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "What I write:"
+  },
+  "24": {
+    "filename": "0024_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "25": {
+    "filename": "0025_NARRATOR_4f2f2520c23f.mp3",
+    "hash": "4f2f2520c23f",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*David,*"
+  },
+  "26": {
+    "filename": "0026_NARRATOR_655751a33e49.mp3",
+    "hash": "655751a33e49",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*Shit. I'm sorry. I should have replied sooner—I've been meaning to, I just didn"
+  },
+  "27": {
+    "filename": "0027_NARRATOR_c861fbaed7bd.mp3",
+    "hash": "c861fbaed7bd",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*The alternator's fixed. Karim sorted it. The boat's fine. Everything's fine, wh"
+  },
+  "28": {
+    "filename": "0028_NARRATOR_5c004993109a.mp3",
+    "hash": "5c004993109a",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*Can we talk? Like, actually talk—not email. Call me whenever. I mean it.*"
+  },
+  "29": {
+    "filename": "0029_NARRATOR_3a860f9ae2ea.mp3",
+    "hash": "3a860f9ae2ea",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "*Joris*"
+  },
+  "30": {
+    "filename": "0030_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "31": {
+    "filename": "0031_NARRATOR_24a61ba48027.mp3",
+    "hash": "24a61ba48027",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I send it before I can delete it again. The \"whoosh\" sound of the outgoing email"
+  },
+  "32": {
+    "filename": "0032_NARRATOR_d8c51a243325.mp3",
+    "hash": "d8c51a243325",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "He calls eleven minutes later. I'm on the foredeck, feet hanging over the bow, w"
+  },
+  "33": {
+    "filename": "0033_JORIS_387c35670c47.mp3",
+    "hash": "387c35670c47",
+    "speaker": "JORIS",
+    "emotion": "nervous",
+    "voice": "onyx",
+    "textPreview": "(nervous) \"David.\""
+  },
+  "34": {
+    "filename": "0034_DAVID_0ad34db56e8b.mp3",
+    "hash": "0ad34db56e8b",
+    "speaker": "DAVID",
+    "emotion": "attempting-casual",
+    "voice": "alloy",
+    "textPreview": "(attempting casual) \"Verbeke. How's the Mediterranean treating you?\""
+  },
+  "35": {
+    "filename": "0035_JORIS_71a634e09c15.mp3",
+    "hash": "71a634e09c15",
+    "speaker": "JORIS",
+    "emotion": "careful",
+    "voice": "onyx",
+    "textPreview": "(carefully) \"Flat and warm. How are you?\""
+  },
+  "36": {
+    "filename": "0036_DAVID_65b3f90b59f4.mp3",
+    "hash": "65b3f90b59f4",
+    "speaker": "DAVID",
+    "emotion": "performing",
+    "voice": "alloy",
+    "textPreview": "(performing) \"Good, good. I mean—you know. You read the email. But yeah, I'm goo"
+  },
+  "37": {
+    "filename": "0037_NARRATOR_29541b7cddaf.mp3",
+    "hash": "29541b7cddaf",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "There's a pause. Not the comfortable kind, the kind that forms between old frien"
+  },
+  "38": {
+    "filename": "0038_DAVID_7b41ea387480.mp3",
+    "hash": "7b41ea387480",
+    "speaker": "DAVID",
+    "emotion": "honest",
+    "voice": "alloy",
+    "textPreview": "(honestly) \"I'm not good.\""
+  },
+  "39": {
+    "filename": "0039_JORIS_90d8b5162e62.mp3",
+    "hash": "90d8b5162e62",
+    "speaker": "JORIS",
+    "emotion": "gentle",
+    "voice": "onyx",
+    "textPreview": "(gently) \"I know.\""
+  },
+  "40": {
+    "filename": "0040_DAVID_c1f894f3d17f.mp3",
+    "hash": "c1f894f3d17f",
+    "speaker": "DAVID",
+    "emotion": "strained",
+    "voice": "alloy",
+    "textPreview": "(strained) \"The stupid thing is, I saw it coming. Not the specifics—I didn't kno"
+  },
+  "41": {
+    "filename": "0041_JORIS_c739fa4ba8e4.mp3",
+    "hash": "c739fa4ba8e4",
+    "speaker": "JORIS",
+    "emotion": "quiet",
+    "voice": "onyx",
+    "textPreview": "(quietly) \"Too many edge cases.\""
+  },
+  "42": {
+    "filename": "0042_DAVID_c66498599aad.mp3",
+    "hash": "c66498599aad",
+    "speaker": "DAVID",
+    "emotion": "bitter",
+    "voice": "alloy",
+    "textPreview": "(bitterly) \"Turns out edge cases are exactly what the models are good at now. Yo"
+  },
+  "43": {
+    "filename": "0043_NARRATOR_35dc5e895564.mp3",
+    "hash": "35dc5e895564",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I hear him breathe. In the background, a door closes—Sofie, maybe, or one of the"
+  },
+  "44": {
+    "filename": "0044_JORIS_49bc7c7147a8.mp3",
+    "hash": "49bc7c7147a8",
+    "speaker": "JORIS",
+    "emotion": "careful",
+    "voice": "onyx",
+    "textPreview": "(carefully) \"How's Sofie taking it?\""
+  },
+  "45": {
+    "filename": "0045_DAVID_916000fe52c8.mp3",
+    "hash": "916000fe52c8",
+    "speaker": "DAVID",
+    "emotion": "measured",
+    "voice": "alloy",
+    "textPreview": "(in a measured tone) \"She's... supportive. She's doing the supportive thing. Mak"
+  },
+  "46": {
+    "filename": "0046_JORIS_3585f4bf2558.mp3",
+    "hash": "3585f4bf2558",
+    "speaker": "JORIS",
+    "emotion": "understanding",
+    "voice": "onyx",
+    "textPreview": "(understanding) \"Yeah.\""
+  },
+  "47": {
+    "filename": "0047_DAVID_bd009d54848f.mp3",
+    "hash": "bd009d54848f",
+    "speaker": "DAVID",
+    "emotion": "unraveling",
+    "voice": "alloy",
+    "textPreview": "(unraveling) \"And the kids don't know. I mean, Lukas is five—he doesn't know wha"
+  },
+  "48": {
+    "filename": "0048_NARRATOR_bcd09ed6dc55.mp3",
+    "hash": "bcd09ed6dc55",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "He laughs. It's the laugh I recognize from nights in Leuven, from the bar after "
+  },
+  "49": {
+    "filename": "0049_JORIS_bd8041ce47d4.mp3",
+    "hash": "bd8041ce47d4",
+    "speaker": "JORIS",
+    "emotion": "direct",
+    "voice": "onyx",
+    "textPreview": "(directly) \"What's the severance situation?\""
+  },
+  "50": {
+    "filename": "0050_DAVID_a20de86cfb93.mp3",
+    "hash": "a20de86cfb93",
+    "speaker": "DAVID",
+    "emotion": "factual",
+    "voice": "alloy",
+    "textPreview": "(factual) \"Three months at full salary. Which runs out in September. I've got sa"
+  },
+  "51": {
+    "filename": "0051_JORIS_e668998dc505.mp3",
+    "hash": "e668998dc505",
+    "speaker": "JORIS",
+    "emotion": "thinking",
+    "voice": "onyx",
+    "textPreview": "(thinking) \"And the market?\""
+  },
+  "52": {
+    "filename": "0052_DAVID_a9ce92b587f4.mp3",
+    "hash": "a9ce92b587f4",
+    "speaker": "DAVID",
+    "emotion": "dark",
+    "voice": "alloy",
+    "textPreview": "(dark) \"The market.\" He says it like the name of a place he's visited and didn't"
+  },
+  "53": {
+    "filename": "0053_NARRATOR_0e47f23829a0.mp3",
+    "hash": "0e47f23829a0",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "It sounds exactly familiar. It sounds like my job. It sounds like the job I do f"
+  },
+  "54": {
+    "filename": "0054_JORIS_f83cf01bd1e8.mp3",
+    "hash": "f83cf01bd1e8",
+    "speaker": "JORIS",
+    "emotion": "honest",
+    "voice": "onyx",
+    "textPreview": "(honestly) \"It sounds like what I do.\""
+  },
+  "55": {
+    "filename": "0055_DAVID_17eea473c419.mp3",
+    "hash": "17eea473c419",
+    "speaker": "DAVID",
+    "emotion": "sharp",
+    "voice": "alloy",
+    "textPreview": "(sharply) \"Yeah. Except they were offering €55K. For a senior with twelve years'"
+  },
+  "56": {
+    "filename": "0056_NARRATOR_12f0dbb9708f.mp3",
+    "hash": "12f0dbb9708f",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Silence. The marina is quiet now, the way it gets in the last hour before dark—t"
+  },
+  "57": {
+    "filename": "0057_DAVID_c467f7e73898.mp3",
+    "hash": "c467f7e73898",
+    "speaker": "DAVID",
+    "emotion": "vulnerable",
+    "voice": "alloy",
+    "textPreview": "(vulnerable) \"Can I tell you something stupid?\""
+  },
+  "58": {
+    "filename": "0058_JORIS_89ddbe5d4ffd.mp3",
+    "hash": "89ddbe5d4ffd",
+    "speaker": "JORIS",
+    "emotion": "open",
+    "voice": "onyx",
+    "textPreview": "(open) \"Always.\""
+  },
+  "59": {
+    "filename": "0059_DAVID_35c6b206f607.mp3",
+    "hash": "35c6b206f607",
+    "speaker": "DAVID",
+    "emotion": "ashamed",
+    "voice": "alloy",
+    "textPreview": "(ashamed) \"The worst part isn't the money. Or the job search. Or any of the prac"
+  },
+  "60": {
+    "filename": "0060_NARRATOR_718bfadad223.mp3",
+    "hash": "718bfadad223",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "His voice catches. Not a break—David wouldn't break, not on the phone, not where"
+  },
+  "61": {
+    "filename": "0061_DAVID_19c05149885b.mp3",
+    "hash": "19c05149885b",
+    "speaker": "DAVID",
+    "emotion": "recovering",
+    "voice": "alloy",
+    "textPreview": "(recovering) \"Sorry. That's—I'm fine. Really.\""
+  },
+  "62": {
+    "filename": "0062_JORIS_e5159aa402a5.mp3",
+    "hash": "e5159aa402a5",
+    "speaker": "JORIS",
+    "emotion": "firm",
+    "voice": "onyx",
+    "textPreview": "(firm) \"Stop saying you're fine.\""
+  },
+  "63": {
+    "filename": "0063_DAVID_ae2bf7f32960.mp3",
+    "hash": "ae2bf7f32960",
+    "speaker": "DAVID",
+    "emotion": "quiet",
+    "voice": "alloy",
+    "textPreview": "(quietly) \"Okay.\""
+  },
+  "64": {
+    "filename": "0064_JORIS_9e102fbc7973.mp3",
+    "hash": "9e102fbc7973",
+    "speaker": "JORIS",
+    "emotion": "honest",
+    "voice": "onyx",
+    "textPreview": "(honestly) \"And stop saying sorry.\""
+  },
+  "65": {
+    "filename": "0065_DAVID_4bc177b9efd1.mp3",
+    "hash": "4bc177b9efd1",
+    "speaker": "DAVID",
+    "emotion": "small-laugh",
+    "voice": "alloy",
+    "textPreview": "(small laugh) \"Old habits.\""
+  },
+  "66": {
+    "filename": "0066_NARRATOR_2f26eb9a7a9d.mp3",
+    "hash": "2f26eb9a7a9d",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "We talk for another forty minutes. It gets easier as it goes—not better, but eas"
+  },
+  "67": {
+    "filename": "0067_NARRATOR_0e1759a6c889.mp3",
+    "hash": "0e1759a6c889",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I tell him about The Dock. About the head count dropping, about Tomás and his po"
+  },
+  "68": {
+    "filename": "0068_DAVID_ee7343f66c65.mp3",
+    "hash": "ee7343f66c65",
+    "speaker": "DAVID",
+    "emotion": "curious",
+    "voice": "alloy",
+    "textPreview": "(curiously) \"Do you think about it? That it could happen to you?\""
+  },
+  "69": {
+    "filename": "0069_NARRATOR_f8f3ef29ed0d.mp3",
+    "hash": "f8f3ef29ed0d",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The question I've been waiting for. The question underneath every question. I lo"
+  },
+  "70": {
+    "filename": "0070_JORIS_82c565b96b80.mp3",
+    "hash": "82c565b96b80",
+    "speaker": "JORIS",
+    "emotion": "truthful",
+    "voice": "onyx",
+    "textPreview": "(truthful) \"Every day.\""
+  },
+  "71": {
+    "filename": "0071_DAVID_be5d88d968ca.mp3",
+    "hash": "be5d88d968ca",
+    "speaker": "DAVID",
+    "emotion": "relieved",
+    "voice": "alloy",
+    "textPreview": "(relieved) \"Good. I mean—not good. But good that you're thinking about it. Most "
+  },
+  "72": {
+    "filename": "0072_JORIS_4ccb5c6d5a55.mp3",
+    "hash": "4ccb5c6d5a55",
+    "speaker": "JORIS",
+    "emotion": "dry",
+    "voice": "onyx",
+    "textPreview": "(dryly) \"What language is it? Python with extra guilt?\""
+  },
+  "73": {
+    "filename": "0073_DAVID_eafae1b626c8.mp3",
+    "hash": "eafae1b626c8",
+    "speaker": "DAVID",
+    "emotion": "genuine-laugh",
+    "voice": "alloy",
+    "textPreview": "(genuine laugh) \"Something like that.\""
+  },
+  "74": {
+    "filename": "0074_NARRATOR_479f96e53bdd.mp3",
+    "hash": "479f96e53bdd",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The laugh is real this time. Small and tired, but real."
+  },
+  "75": {
+    "filename": "0075_DAVID_f93535c223fa.mp3",
+    "hash": "f93535c223fa",
+    "speaker": "DAVID",
+    "emotion": "serious",
+    "voice": "alloy",
+    "textPreview": "(serious) \"Joris.\""
+  },
+  "76": {
+    "filename": "0076_JORIS_6ffed5a31243.mp3",
+    "hash": "6ffed5a31243",
+    "speaker": "JORIS",
+    "emotion": "listening",
+    "voice": "onyx",
+    "textPreview": "(listening) \"Yeah?\""
+  },
+  "77": {
+    "filename": "0077_DAVID_b7437b2622e0.mp3",
+    "hash": "b7437b2622e0",
+    "speaker": "DAVID",
+    "emotion": "honest",
+    "voice": "alloy",
+    "textPreview": "(honestly) \"Thanks for calling. Or—thanks for letting me call. I know the email "
+  },
+  "78": {
+    "filename": "0078_JORIS_a955a340b201.mp3",
+    "hash": "a955a340b201",
+    "speaker": "JORIS",
+    "emotion": "guilty",
+    "voice": "onyx",
+    "textPreview": "(guilty) \"I should have called sooner.\""
+  },
+  "79": {
+    "filename": "0079_DAVID_953929579f35.mp3",
+    "hash": "953929579f35",
+    "speaker": "DAVID",
+    "emotion": "forgiving",
+    "voice": "alloy",
+    "textPreview": "(forgiving) \"You called. That's enough.\""
+  },
+  "80": {
+    "filename": "0080_NARRATOR_377cfeb94202.mp3",
+    "hash": "377cfeb94202",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "It isn't enough. We both know it isn't enough. But it's what we have, and David "
+  },
+  "81": {
+    "filename": "0081_DAVID_e3fdaefbc1eb.mp3",
+    "hash": "e3fdaefbc1eb",
+    "speaker": "DAVID",
+    "emotion": "tired",
+    "voice": "alloy",
+    "textPreview": "(tiredly) \"I should go. Bedtime stories. Lukas is on his third reading of *Where"
+  },
+  "82": {
+    "filename": "0082_JORIS_1068041382a6.mp3",
+    "hash": "1068041382a6",
+    "speaker": "JORIS",
+    "emotion": "warm",
+    "voice": "onyx",
+    "textPreview": "(warmly) \"Give him a roar from me.\""
+  },
+  "83": {
+    "filename": "0083_DAVID_c63d10bbd4e6.mp3",
+    "hash": "c63d10bbd4e6",
+    "speaker": "DAVID",
+    "emotion": "soft",
+    "voice": "alloy",
+    "textPreview": "(soft) \"I will. Hey—if you hear of anything. Doesn't have to be perfect. Just..."
+  },
+  "84": {
+    "filename": "0084_JORIS_82b7cf28414b.mp3",
+    "hash": "82b7cf28414b",
+    "speaker": "JORIS",
+    "emotion": "promising",
+    "voice": "onyx",
+    "textPreview": "(promising) \"I'll look. I promise.\""
+  },
+  "85": {
+    "filename": "0085_DAVID_44116cf3831a.mp3",
+    "hash": "44116cf3831a",
+    "speaker": "DAVID",
+    "emotion": "last",
+    "voice": "alloy",
+    "textPreview": "(last) \"Thanks, Verbeke. Take care of the boat.\""
+  },
+  "86": {
+    "filename": "0086_JORIS_6764c89321c3.mp3",
+    "hash": "6764c89321c3",
+    "speaker": "JORIS",
+    "emotion": "last",
+    "voice": "onyx",
+    "textPreview": "(last) \"Take care of yourself, David.\""
+  },
+  "87": {
+    "filename": "0087_NARRATOR_04759434efdc.mp3",
+    "hash": "04759434efdc",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The line goes dead. I keep the phone against my ear for a few seconds longer, li"
+  },
+  "88": {
+    "filename": "0088_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  },
+  "89": {
+    "filename": "0089_NARRATOR_3f45d938b479.mp3",
+    "hash": "3f45d938b479",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The marina at night. No wind. The water in the harbor is black and still, reflec"
+  },
+  "90": {
+    "filename": "0090_NARRATOR_42b380ca3d3c.mp3",
+    "hash": "42b380ca3d3c",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I sit in the cockpit and I don't open my laptop and I don't check the PR queue a"
+  },
+  "91": {
+    "filename": "0091_NARRATOR_fad2f1ace4b1.mp3",
+    "hash": "fad2f1ace4b1",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "David. Four thousand eight hundred forty-seven pull requests. A number he should"
+  },
+  "92": {
+    "filename": "0092_NARRATOR_85b65b277f56.mp3",
+    "hash": "85b65b277f56",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I think about his voice on the phone. The way it went tight when he mentioned th"
+  },
+  "93": {
+    "filename": "0093_NARRATOR_17484c1f5c32.mp3",
+    "hash": "17484c1f5c32",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "They don't look up because looking up means acknowledging it, and acknowledging "
+  },
+  "94": {
+    "filename": "0094_NARRATOR_a32948a72772.mp3",
+    "hash": "a32948a72772",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I know because I've done it. Not the walking—the not looking up. Every time some"
+  },
+  "95": {
+    "filename": "0095_NARRATOR_6343c0b98709.mp3",
+    "hash": "6343c0b98709",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "But David is not a number. David is the person who drove three hours to help me "
+  },
+  "96": {
+    "filename": "0096_NARRATOR_e4bab423c55b.mp3",
+    "hash": "e4bab423c55b",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "David is not supposed to get cut. David is the infrastructure. David is the 3 AM"
+  },
+  "97": {
+    "filename": "0097_NARRATOR_3f2020a39bb6.mp3",
+    "hash": "3f2020a39bb6",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "And if David can be cut—David, with his twelve years and his 4,847 pull requests"
+  },
+  "98": {
+    "filename": "0098_NARRATOR_e7173f200ae9.mp3",
+    "hash": "e7173f200ae9",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "If David can be cut, I can be cut."
+  },
+  "99": {
+    "filename": "0099_NARRATOR_e3cda5796e9b.mp3",
+    "hash": "e3cda5796e9b",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "If David can be cut, everyone can be cut."
+  },
+  "100": {
+    "filename": "0100_NARRATOR_199e8aed7af7.mp3",
+    "hash": "199e8aed7af7",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I look at the marina. The boats in their berths, the masts against the sky, the "
+  },
+  "101": {
+    "filename": "0101_NARRATOR_641fb8a41f2b.mp3",
+    "hash": "641fb8a41f2b",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "My bet was this: that if I kept my expenses low and my skills sharp and my life "
+  },
+  "102": {
+    "filename": "0102_NARRATOR_44330fedad5b.mp3",
+    "hash": "44330fedad5b",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "But David was smart too. David was competent and experienced and careful and he "
+  },
+  "103": {
+    "filename": "0103_NARRATOR_436e6e5a503e.mp3",
+    "hash": "436e6e5a503e",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "The guitar from three berths down has stopped. The marina is silent now, truly s"
+  },
+  "104": {
+    "filename": "0104_NARRATOR_47b5121468c8.mp3",
+    "hash": "47b5121468c8",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I go below. Brush my teeth. Climb into the V-berth. Open the notebook."
+  },
+  "105": {
+    "filename": "0105_NARRATOR_07c7681f1d17.mp3",
+    "hash": "07c7681f1d17",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Today's number at The Dock: seventeen. Down one from the day before. I write it "
+  },
+  "106": {
+    "filename": "0106_NARRATOR_aba924a9963d.mp3",
+    "hash": "aba924a9963d",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Then, underneath, for the first time, I write a different number. Not a head cou"
+  },
+  "107": {
+    "filename": "0107_NARRATOR_708e490eee2a.mp3",
+    "hash": "708e490eee2a",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Eight months of savings at current burn rate. Fourteen months if I cut everythin"
+  },
+  "108": {
+    "filename": "0108_NARRATOR_46eadafde086.mp3",
+    "hash": "46eadafde086",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I've never done this math before. I've never needed to. The contracts have alway"
+  },
+  "109": {
+    "filename": "0109_NARRATOR_16f179fa98ce.mp3",
+    "hash": "16f179fa98ce",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "But David's work was natural and inevitable too, until it wasn't."
+  },
+  "110": {
+    "filename": "0110_NARRATOR_720477b9fbcd.mp3",
+    "hash": "720477b9fbcd",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I close the notebook. I don't close my eyes. I lie in the V-berth and look at th"
+  },
+  "111": {
+    "filename": "0111_NARRATOR_a383c4c03b41.mp3",
+    "hash": "a383c4c03b41",
+    "speaker": "NARRATOR",
+    "emotion": "quiet",
+    "voice": "onyx",
+    "textPreview": "(quietly) The difference between us is that David knows what he's lost. I'm stil"
+  },
+  "112": {
+    "filename": "0112_NARRATOR_e09cd742a462.mp3",
+    "hash": "e09cd742a462",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "Sleep comes late. The boat rocks. Somewhere, a halyard I forgot to secure taps a"
+  },
+  "113": {
+    "filename": "0113_NARRATOR_15c183525c20.mp3",
+    "hash": "15c183525c20",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "I don't answer it."
+  },
+  "114": {
+    "filename": "0114_NARRATOR_79f540571fb5.mp3",
+    "hash": "79f540571fb5",
+    "speaker": "NARRATOR",
+    "emotion": null,
+    "voice": "onyx",
+    "textPreview": "---"
+  }
+}
