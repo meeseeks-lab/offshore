@@ -192,8 +192,30 @@ async function generateEdgeTTS(text, edgeVoice, outputPath) {
   });
 }
 
+// Rate limiting config
+const MAX_RETRIES = 5;
+const BASE_DELAY_MS = 500;        // Minimum delay between requests
+const RATE_LIMIT_BACKOFF_MS = 10000; // Initial backoff on 429
+
+// Cache API key once
+let _apiKeyCache = null;
+function getApiKey() {
+  if (!_apiKeyCache) {
+    _apiKeyCache = execSync('pass show openai/api-key', { encoding: 'utf-8' }).trim();
+  }
+  return _apiKeyCache;
+}
+
+/**
+ * Sleep helper
+ */
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
 /**
  * Generate audio for a single segment using OpenAI TTS (or Edge TTS for edge: voices)
+ * Includes retry with exponential backoff for 429s
  */
 async function generateSegmentAudio(segment, index, outputDir) {
   const voice = getVoice(segment.speaker);
@@ -205,8 +227,7 @@ async function generateSegmentAudio(segment, index, outputDir) {
     return generateEdgeTTS(segment.text, edgeVoice, outputPath);
   }
   
-  // Get API key
-  const apiKey = execSync('pass show openai/api-key', { encoding: 'utf-8' }).trim();
+  const apiKey = getApiKey();
   
   const payload = JSON.stringify({
     model: TTS_MODEL,
@@ -214,27 +235,62 @@ async function generateSegmentAudio(segment, index, outputDir) {
     voice: voice
   });
   
-  return new Promise((resolve, reject) => {
-    const curl = spawn('curl', [
-      '-s',
-      '--http1.1',
-      'https://api.openai.com/v1/audio/speech',
-      '-H', `Authorization: Bearer ${apiKey}`,
-      '-H', 'Content-Type: application/json',
-      '-d', payload,
-      '-o', outputPath
-    ]);
+  for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
+    if (attempt > 0) {
+      const backoff = RATE_LIMIT_BACKOFF_MS * Math.pow(2, attempt - 1);
+      process.stdout.write(` [retry ${attempt}/${MAX_RETRIES}, waiting ${(backoff/1000).toFixed(0)}s]`);
+      await sleep(backoff);
+    }
     
-    curl.on('close', (code) => {
-      if (code === 0) {
-        resolve(outputPath);
-      } else {
-        reject(new Error(`curl exited with code ${code}`));
-      }
+    await new Promise((resolve, reject) => {
+      const curl = spawn('curl', [
+        '-s',
+        '-w', '\n%{http_code}',  // Append HTTP status code
+        '--http1.1',
+        'https://api.openai.com/v1/audio/speech',
+        '-H', `Authorization: Bearer ${apiKey}`,
+        '-H', 'Content-Type: application/json',
+        '-d', payload,
+        '-o', outputPath
+      ]);
+      
+      let stderr = '';
+      curl.stderr.on('data', (d) => stderr += d);
+      
+      curl.on('close', (code) => {
+        if (code !== 0) {
+          reject(new Error(`curl exited with code ${code}: ${stderr}`));
+        } else {
+          resolve();
+        }
+      });
+      
+      curl.on('error', reject);
     });
     
-    curl.on('error', reject);
-  });
+    // Check if the output is actually audio (not a JSON error response)
+    if (fs.existsSync(outputPath)) {
+      const stat = fs.statSync(outputPath);
+      if (stat.size < 256) {
+        // Likely a JSON error - read and check
+        const content = fs.readFileSync(outputPath, 'utf-8');
+        try {
+          const err = JSON.parse(content);
+          if (err.error?.type === 'rate_limit_error' || err.error?.code === 'rate_limit_exceeded') {
+            if (attempt < MAX_RETRIES) continue; // Retry
+            throw new Error(`Rate limited after ${MAX_RETRIES} retries: ${content}`);
+          }
+          throw new Error(`API error: ${content}`);
+        } catch (e) {
+          if (e.message.startsWith('Rate limited') || e.message.startsWith('API error')) throw e;
+          // Not JSON, might be very short valid audio — accept it
+        }
+      }
+      return outputPath;
+    }
+    
+    throw new Error('No output file generated');
+  }
 }
 
 /**
@@ -340,6 +396,11 @@ async function main() {
       const outputPath = await generateSegmentAudio(seg, i, tempDir);
       segmentPaths.push(outputPath);
       console.log(' ✓');
+      
+      // Rate limit: pause between OpenAI requests (skip for Edge TTS)
+      if (!voice.startsWith('edge:') && i < segments.length - 1) {
+        await sleep(BASE_DELAY_MS);
+      }
     } catch (err) {
       console.log(' ✗');
       console.error(`    Error: ${err.message}`);
